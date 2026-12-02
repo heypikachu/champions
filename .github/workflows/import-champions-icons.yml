@@ -1,0 +1,107 @@
+name: Import Champions icons
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-champions-icons.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: champions-icon-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch and validate original PNGs
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.request, urllib.parse, time, struct, zlib, concurrent.futures
+          catalog = json.loads(pathlib.Path("items/catalog.json").read_text())
+          allowed = ("/itemdex/sprites/", "/pokemonchampions/icon/", "/pokemonchampions/custom/icon/", "/pokedex-champions/icon/")
+          root = pathlib.Path("items").resolve()
+          def valid_png(data):
+              if not data.startswith(b"\x89PNG\r\n\x1a\n") or len(data) < 45:
+                  return False
+              pos = 8
+              first = True
+              seen_idat = False
+              while pos + 12 <= len(data):
+                  n = struct.unpack(">I", data[pos:pos+4])[0]
+                  end = pos+12+n
+                  if end > len(data):
+                      return False
+                  tag = data[pos+4:pos+8]
+                  chunk = data[pos+8:pos+8+n]
+                  if zlib.crc32(tag+chunk) & 0xffffffff != struct.unpack(">I", data[pos+8+n:end])[0]:
+                      return False
+                  if first:
+                      if tag != b"IHDR" or n != 13:
+                          return False
+                      w,h = struct.unpack(">II", chunk[:8])
+                      if not (0 < w <= 4096 and 0 < h <= 4096):
+                          return False
+                      first = False
+                  if tag == b"IDAT":
+                      seen_idat = True
+                  if tag == b"IEND":
+                      return seen_idat and n == 0 and end == len(data)
+                  pos = end
+              return False
+          def fetch(asset):
+              target = pathlib.Path(asset["path"])
+              src = asset["source"]
+              u = urllib.parse.urlsplit(src)
+              if u.scheme != "https" or u.hostname not in ("serebii.net", "www.serebii.net") or not u.path.startswith(allowed):
+                  return ("failed", str(target), "unexpected source")
+              if not target.resolve().is_relative_to(root) or target.suffix != ".png":
+                  return ("failed", str(target), "invalid destination")
+              if target.exists():
+                  if valid_png(target.read_bytes()):
+                      return ("existing", str(target), "")
+                  return ("failed", str(target), "existing file not a valid PNG; not overwritten")
+              error = ""
+              for host in ("serebii.net", "www.serebii.net"):
+                  try:
+                      url = urllib.parse.urlunsplit(("https", host, urllib.parse.quote(urllib.parse.unquote(u.path), safe="/-._~"), "", ""))
+                      req = urllib.request.Request(url, headers={"User-Agent":"HeyPikachu icon catalog (editorial reference; one-time import)"})
+                      with urllib.request.urlopen(req, timeout=15) as response:
+                          if urllib.parse.urlsplit(response.geturl()).hostname not in ("serebii.net", "www.serebii.net"):
+                              raise ValueError("unexpected redirect host")
+                          data = response.read(4*1024*1024+1)
+                      if len(data) > 4*1024*1024 or not valid_png(data):
+                          raise ValueError("response is not a valid PNG")
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      target.write_bytes(data)
+                      return ("imported", str(target), "")
+                  except Exception as exc:
+                      error = str(exc)
+                      time.sleep(0.5)
+              return ("failed", str(target), error)
+          assets = sorted(catalog["assets"], key=lambda a: (a["path"] not in catalog["m9"], a["path"]))
+          results = []
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              for result in pool.map(fetch, assets):
+                  results.append(result)
+                  if result[0] == "failed":
+                      print("FAILED", result[1], result[2])
+          report = {"imported":sum(x[0]=="imported" for x in results), "existing":sum(x[0]=="existing" for x in results), "failed":[{"path":x[1],"reason":x[2]} for x in results if x[0]=="failed"], "m9_verified":sum(x[0]!="failed" and x[1] in catalog["m9"] for x in results)}
+          pathlib.Path("items/import-report.json").write_text(json.dumps(report,indent=2)+"\n")
+          print(json.dumps({k:v if k!="failed" else len(v) for k,v in report.items()}))
+          PY
+      - name: Publish only validated icons and import report
+        run: |
+          git add -- items/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import validated Champions PNG icons"
+          git push origin HEAD:main
