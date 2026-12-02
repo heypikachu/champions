@@ -1,0 +1,4208 @@
+{
+  "schema": 1,
+  "event": "Monthly Challenge Series December 2026",
+  "regulation": "M-D",
+  "verified": "2026-12-02",
+  "sources": {
+    "pokemon": "https://web-view.app.pokemonchampions.jp/battle/pages/events/ic179489822481xiaeyq/en/pokemon.html",
+    "items": "https://web-view.app.pokemonchampions.jp/battle/pages/events/ic179489822481xiaeyq/en/item.html",
+    "moves": "https://web-view.app.pokemonchampions.jp/battle/pages/events/ic179489822481xiaeyq/en/waza.html",
+    "rules": "https://web-view.app.pokemonchampions.jp/battle/pages/events/ic179489822481xiaeyq/en/event.html",
+    "announcement": "https://champions-news.pokemon-home.com/en/page/886.html"
+  },
+  "counts": {
+    "pokemon": 287,
+    "species": 254,
+    "items": 178,
+    "moves": 522
+  },
+  "pokemon": [
+    {
+      "id": 3,
+      "name": "Venusaur",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/3.png",
+      "legendary": false
+    },
+    {
+      "id": 6,
+      "name": "Charizard",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/6.png",
+      "legendary": false
+    },
+    {
+      "id": 9,
+      "name": "Blastoise",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/9.png",
+      "legendary": false
+    },
+    {
+      "id": 15,
+      "name": "Beedrill",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/15.png",
+      "legendary": false
+    },
+    {
+      "id": 18,
+      "name": "Pidgeot",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/18.png",
+      "legendary": false
+    },
+    {
+      "id": 24,
+      "name": "Arbok",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/24.png",
+      "legendary": false
+    },
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/25.png",
+      "legendary": false
+    },
+    {
+      "id": 26,
+      "name": "Raichu",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/26.png",
+      "legendary": false
+    },
+    {
+      "id": 26,
+      "name": "Raichu (Alolan Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 36,
+      "name": "Clefable",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/36.png",
+      "legendary": false
+    },
+    {
+      "id": 38,
+      "name": "Ninetales",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/38.png",
+      "legendary": false
+    },
+    {
+      "id": 38,
+      "name": "Ninetales (Alolan Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 40,
+      "name": "Wigglytuff",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/40.png",
+      "legendary": false
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/45.png",
+      "legendary": false
+    },
+    {
+      "id": 53,
+      "name": "Persian",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/53.png",
+      "legendary": false
+    },
+    {
+      "id": 53,
+      "name": "Persian (Alolan Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 59,
+      "name": "Arcanine",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/59.png",
+      "legendary": false
+    },
+    {
+      "id": 59,
+      "name": "Arcanine (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 65,
+      "name": "Alakazam",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/65.png",
+      "legendary": false
+    },
+    {
+      "id": 68,
+      "name": "Machamp",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/68.png",
+      "legendary": false
+    },
+    {
+      "id": 71,
+      "name": "Victreebel",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/71.png",
+      "legendary": false
+    },
+    {
+      "id": 80,
+      "name": "Slowbro",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/80.png",
+      "legendary": false
+    },
+    {
+      "id": 80,
+      "name": "Slowbro (Galarian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 83,
+      "name": "Farfetch’d",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/83.png",
+      "legendary": false
+    },
+    {
+      "id": 94,
+      "name": "Gengar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/94.png",
+      "legendary": false
+    },
+    {
+      "id": 115,
+      "name": "Kangaskhan",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/115.png",
+      "legendary": false
+    },
+    {
+      "id": 121,
+      "name": "Starmie",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/121.png",
+      "legendary": false
+    },
+    {
+      "id": 122,
+      "name": "Mr. Mime",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/122.png",
+      "legendary": false
+    },
+    {
+      "id": 127,
+      "name": "Pinsir",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/127.png",
+      "legendary": false
+    },
+    {
+      "id": 128,
+      "name": "Tauros",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/128.png",
+      "legendary": false
+    },
+    {
+      "id": 128,
+      "name": "Tauros (Paldean Form (Combat Breed))",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 128,
+      "name": "Tauros (Paldean Form (Blaze Breed))",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 128,
+      "name": "Tauros (Paldean Form (Aqua Breed))",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 130,
+      "name": "Gyarados",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/130.png",
+      "legendary": false
+    },
+    {
+      "id": 132,
+      "name": "Ditto",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/132.png",
+      "legendary": false
+    },
+    {
+      "id": 134,
+      "name": "Vaporeon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/134.png",
+      "legendary": false
+    },
+    {
+      "id": 135,
+      "name": "Jolteon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/135.png",
+      "legendary": false
+    },
+    {
+      "id": 136,
+      "name": "Flareon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/136.png",
+      "legendary": false
+    },
+    {
+      "id": 142,
+      "name": "Aerodactyl",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/142.png",
+      "legendary": false
+    },
+    {
+      "id": 143,
+      "name": "Snorlax",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/143.png",
+      "legendary": false
+    },
+    {
+      "id": 149,
+      "name": "Dragonite",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/149.png",
+      "legendary": false
+    },
+    {
+      "id": 154,
+      "name": "Meganium",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/154.png",
+      "legendary": false
+    },
+    {
+      "id": 157,
+      "name": "Typhlosion",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/157.png",
+      "legendary": false
+    },
+    {
+      "id": 157,
+      "name": "Typhlosion (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 160,
+      "name": "Feraligatr",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/160.png",
+      "legendary": false
+    },
+    {
+      "id": 168,
+      "name": "Ariados",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/168.png",
+      "legendary": false
+    },
+    {
+      "id": 181,
+      "name": "Ampharos",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/181.png",
+      "legendary": false
+    },
+    {
+      "id": 184,
+      "name": "Azumarill",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/184.png",
+      "legendary": false
+    },
+    {
+      "id": 186,
+      "name": "Politoed",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/186.png",
+      "legendary": false
+    },
+    {
+      "id": 196,
+      "name": "Espeon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/196.png",
+      "legendary": false
+    },
+    {
+      "id": 197,
+      "name": "Umbreon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/197.png",
+      "legendary": false
+    },
+    {
+      "id": 199,
+      "name": "Slowking",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/199.png",
+      "legendary": false
+    },
+    {
+      "id": 199,
+      "name": "Slowking (Galarian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 205,
+      "name": "Forretress",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/205.png",
+      "legendary": false
+    },
+    {
+      "id": 208,
+      "name": "Steelix",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/208.png",
+      "legendary": false
+    },
+    {
+      "id": 211,
+      "name": "Qwilfish",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/211.png",
+      "legendary": false
+    },
+    {
+      "id": 212,
+      "name": "Scizor",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/212.png",
+      "legendary": false
+    },
+    {
+      "id": 214,
+      "name": "Heracross",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/214.png",
+      "legendary": false
+    },
+    {
+      "id": 227,
+      "name": "Skarmory",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/227.png",
+      "legendary": false
+    },
+    {
+      "id": 229,
+      "name": "Houndoom",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/229.png",
+      "legendary": false
+    },
+    {
+      "id": 248,
+      "name": "Tyranitar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/248.png",
+      "legendary": false
+    },
+    {
+      "id": 254,
+      "name": "Sceptile",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/254.png",
+      "legendary": false
+    },
+    {
+      "id": 257,
+      "name": "Blaziken",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/257.png",
+      "legendary": false
+    },
+    {
+      "id": 260,
+      "name": "Swampert",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/260.png",
+      "legendary": false
+    },
+    {
+      "id": 279,
+      "name": "Pelipper",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/279.png",
+      "legendary": false
+    },
+    {
+      "id": 282,
+      "name": "Gardevoir",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/282.png",
+      "legendary": false
+    },
+    {
+      "id": 302,
+      "name": "Sableye",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/302.png",
+      "legendary": false
+    },
+    {
+      "id": 303,
+      "name": "Mawile",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/303.png",
+      "legendary": false
+    },
+    {
+      "id": 306,
+      "name": "Aggron",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/306.png",
+      "legendary": false
+    },
+    {
+      "id": 308,
+      "name": "Medicham",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/308.png",
+      "legendary": false
+    },
+    {
+      "id": 310,
+      "name": "Manectric",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/310.png",
+      "legendary": false
+    },
+    {
+      "id": 317,
+      "name": "Swalot",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/317.png",
+      "legendary": false
+    },
+    {
+      "id": 319,
+      "name": "Sharpedo",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/319.png",
+      "legendary": false
+    },
+    {
+      "id": 323,
+      "name": "Camerupt",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/323.png",
+      "legendary": false
+    },
+    {
+      "id": 324,
+      "name": "Torkoal",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/324.png",
+      "legendary": false
+    },
+    {
+      "id": 326,
+      "name": "Grumpig",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 330,
+      "name": "Flygon",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 334,
+      "name": "Altaria",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/334.png",
+      "legendary": false
+    },
+    {
+      "id": 335,
+      "name": "Zangoose",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 336,
+      "name": "Seviper",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 350,
+      "name": "Milotic",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/350.png",
+      "legendary": false
+    },
+    {
+      "id": 351,
+      "name": "Castform",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/351.png",
+      "legendary": false
+    },
+    {
+      "id": 352,
+      "name": "Kecleon",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 354,
+      "name": "Banette",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/354.png",
+      "legendary": false
+    },
+    {
+      "id": 358,
+      "name": "Chimecho",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/358.png",
+      "legendary": false
+    },
+    {
+      "id": 359,
+      "name": "Absol",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/359.png",
+      "legendary": false
+    },
+    {
+      "id": 362,
+      "name": "Glalie",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/362.png",
+      "legendary": false
+    },
+    {
+      "id": 373,
+      "name": "Salamence",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/373.png",
+      "legendary": false
+    },
+    {
+      "id": 376,
+      "name": "Metagross",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/376.png",
+      "legendary": false
+    },
+    {
+      "id": 377,
+      "name": "Regirock",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 378,
+      "name": "Regice",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 379,
+      "name": "Registeel",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 380,
+      "name": "Latias",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 381,
+      "name": "Latios",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 389,
+      "name": "Torterra",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/389.png",
+      "legendary": false
+    },
+    {
+      "id": 392,
+      "name": "Infernape",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/392.png",
+      "legendary": false
+    },
+    {
+      "id": 395,
+      "name": "Empoleon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/395.png",
+      "legendary": false
+    },
+    {
+      "id": 398,
+      "name": "Staraptor",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/398.png",
+      "legendary": false
+    },
+    {
+      "id": 405,
+      "name": "Luxray",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/405.png",
+      "legendary": false
+    },
+    {
+      "id": 407,
+      "name": "Roserade",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/407.png",
+      "legendary": false
+    },
+    {
+      "id": 409,
+      "name": "Rampardos",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/409.png",
+      "legendary": false
+    },
+    {
+      "id": 411,
+      "name": "Bastiodon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/411.png",
+      "legendary": false
+    },
+    {
+      "id": 428,
+      "name": "Lopunny",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/428.png",
+      "legendary": false
+    },
+    {
+      "id": 442,
+      "name": "Spiritomb",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/442.png",
+      "legendary": false
+    },
+    {
+      "id": 445,
+      "name": "Garchomp",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/445.png",
+      "legendary": false
+    },
+    {
+      "id": 448,
+      "name": "Lucario",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/448.png",
+      "legendary": false
+    },
+    {
+      "id": 450,
+      "name": "Hippowdon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/450.png",
+      "legendary": false
+    },
+    {
+      "id": 454,
+      "name": "Toxicroak",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/454.png",
+      "legendary": false
+    },
+    {
+      "id": 460,
+      "name": "Abomasnow",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/460.png",
+      "legendary": false
+    },
+    {
+      "id": 461,
+      "name": "Weavile",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/461.png",
+      "legendary": false
+    },
+    {
+      "id": 464,
+      "name": "Rhyperior",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/464.png",
+      "legendary": false
+    },
+    {
+      "id": 470,
+      "name": "Leafeon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/470.png",
+      "legendary": false
+    },
+    {
+      "id": 471,
+      "name": "Glaceon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/471.png",
+      "legendary": false
+    },
+    {
+      "id": 472,
+      "name": "Gliscor",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/472.png",
+      "legendary": false
+    },
+    {
+      "id": 473,
+      "name": "Mamoswine",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/473.png",
+      "legendary": false
+    },
+    {
+      "id": 474,
+      "name": "Porygon-Z",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 475,
+      "name": "Gallade",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/475.png",
+      "legendary": false
+    },
+    {
+      "id": 478,
+      "name": "Froslass",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/478.png",
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Rotom)",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/479.png",
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Heat Rotom)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Wash Rotom)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Frost Rotom)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Fan Rotom)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 479,
+      "name": "Rotom (Mow Rotom)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 485,
+      "name": "Heatran",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 486,
+      "name": "Regigigas",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 497,
+      "name": "Serperior",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/497.png",
+      "legendary": false
+    },
+    {
+      "id": 500,
+      "name": "Emboar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/500.png",
+      "legendary": false
+    },
+    {
+      "id": 503,
+      "name": "Samurott",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/503.png",
+      "legendary": false
+    },
+    {
+      "id": 503,
+      "name": "Samurott (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 505,
+      "name": "Watchog",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/505.png",
+      "legendary": false
+    },
+    {
+      "id": 510,
+      "name": "Liepard",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/510.png",
+      "legendary": false
+    },
+    {
+      "id": 512,
+      "name": "Simisage",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/512.png",
+      "legendary": false
+    },
+    {
+      "id": 514,
+      "name": "Simisear",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/514.png",
+      "legendary": false
+    },
+    {
+      "id": 516,
+      "name": "Simipour",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/516.png",
+      "legendary": false
+    },
+    {
+      "id": 518,
+      "name": "Musharna",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/518.png",
+      "legendary": false
+    },
+    {
+      "id": 530,
+      "name": "Excadrill",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/530.png",
+      "legendary": false
+    },
+    {
+      "id": 531,
+      "name": "Audino",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/531.png",
+      "legendary": false
+    },
+    {
+      "id": 534,
+      "name": "Conkeldurr",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/534.png",
+      "legendary": false
+    },
+    {
+      "id": 545,
+      "name": "Scolipede",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/545.png",
+      "legendary": false
+    },
+    {
+      "id": 547,
+      "name": "Whimsicott",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/547.png",
+      "legendary": false
+    },
+    {
+      "id": 553,
+      "name": "Krookodile",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/553.png",
+      "legendary": false
+    },
+    {
+      "id": 560,
+      "name": "Scrafty",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/560.png",
+      "legendary": false
+    },
+    {
+      "id": 563,
+      "name": "Cofagrigus",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/563.png",
+      "legendary": false
+    },
+    {
+      "id": 569,
+      "name": "Garbodor",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/569.png",
+      "legendary": false
+    },
+    {
+      "id": 571,
+      "name": "Zoroark",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/571.png",
+      "legendary": false
+    },
+    {
+      "id": 571,
+      "name": "Zoroark (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 579,
+      "name": "Reuniclus",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/579.png",
+      "legendary": false
+    },
+    {
+      "id": 584,
+      "name": "Vanilluxe",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/584.png",
+      "legendary": false
+    },
+    {
+      "id": 587,
+      "name": "Emolga",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/587.png",
+      "legendary": false
+    },
+    {
+      "id": 604,
+      "name": "Eelektross",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/604.png",
+      "legendary": false
+    },
+    {
+      "id": 609,
+      "name": "Chandelure",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/609.png",
+      "legendary": false
+    },
+    {
+      "id": 614,
+      "name": "Beartic",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/614.png",
+      "legendary": false
+    },
+    {
+      "id": 615,
+      "name": "Cryogonal",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 618,
+      "name": "Stunfisk",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/618.png",
+      "legendary": false
+    },
+    {
+      "id": 618,
+      "name": "Stunfisk (Galarian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 623,
+      "name": "Golurk",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/623.png",
+      "legendary": false
+    },
+    {
+      "id": 635,
+      "name": "Hydreigon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/635.png",
+      "legendary": false
+    },
+    {
+      "id": 637,
+      "name": "Volcarona",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/637.png",
+      "legendary": false
+    },
+    {
+      "id": 638,
+      "name": "Cobalion",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 639,
+      "name": "Terrakion",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 640,
+      "name": "Virizion",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 652,
+      "name": "Chesnaught",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/652.png",
+      "legendary": false
+    },
+    {
+      "id": 655,
+      "name": "Delphox",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/655.png",
+      "legendary": false
+    },
+    {
+      "id": 658,
+      "name": "Greninja",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/658.png",
+      "legendary": false
+    },
+    {
+      "id": 658,
+      "name": "Greninja (Battle Bond)",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/658.png",
+      "legendary": false
+    },
+    {
+      "id": 660,
+      "name": "Diggersby",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/660.png",
+      "legendary": false
+    },
+    {
+      "id": 663,
+      "name": "Talonflame",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/663.png",
+      "legendary": false
+    },
+    {
+      "id": 666,
+      "name": "Vivillon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/666.png",
+      "legendary": false
+    },
+    {
+      "id": 668,
+      "name": "Pyroar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/668.png",
+      "legendary": false
+    },
+    {
+      "id": 670,
+      "name": "Floette",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 671,
+      "name": "Florges",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/671.png",
+      "legendary": false
+    },
+    {
+      "id": 673,
+      "name": "Gogoat",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/673.png",
+      "legendary": false
+    },
+    {
+      "id": 675,
+      "name": "Pangoro",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/675.png",
+      "legendary": false
+    },
+    {
+      "id": 676,
+      "name": "Furfrou",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/676.png",
+      "legendary": false
+    },
+    {
+      "id": 678,
+      "name": "Meowstic (Male)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 678,
+      "name": "Meowstic (Female)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 681,
+      "name": "Aegislash",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/681.png",
+      "legendary": false
+    },
+    {
+      "id": 683,
+      "name": "Aromatisse",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/683.png",
+      "legendary": false
+    },
+    {
+      "id": 685,
+      "name": "Slurpuff",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/685.png",
+      "legendary": false
+    },
+    {
+      "id": 687,
+      "name": "Malamar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/687.png",
+      "legendary": false
+    },
+    {
+      "id": 689,
+      "name": "Barbaracle",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/689.png",
+      "legendary": false
+    },
+    {
+      "id": 691,
+      "name": "Dragalge",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/691.png",
+      "legendary": false
+    },
+    {
+      "id": 693,
+      "name": "Clawitzer",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/693.png",
+      "legendary": false
+    },
+    {
+      "id": 695,
+      "name": "Heliolisk",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/695.png",
+      "legendary": false
+    },
+    {
+      "id": 697,
+      "name": "Tyrantrum",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/697.png",
+      "legendary": false
+    },
+    {
+      "id": 699,
+      "name": "Aurorus",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/699.png",
+      "legendary": false
+    },
+    {
+      "id": 700,
+      "name": "Sylveon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/700.png",
+      "legendary": false
+    },
+    {
+      "id": 701,
+      "name": "Hawlucha",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/701.png",
+      "legendary": false
+    },
+    {
+      "id": 702,
+      "name": "Dedenne",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/702.png",
+      "legendary": false
+    },
+    {
+      "id": 706,
+      "name": "Goodra",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/706.png",
+      "legendary": false
+    },
+    {
+      "id": 706,
+      "name": "Goodra (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 707,
+      "name": "Klefki",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/707.png",
+      "legendary": false
+    },
+    {
+      "id": 709,
+      "name": "Trevenant",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/709.png",
+      "legendary": false
+    },
+    {
+      "id": 711,
+      "name": "Gourgeist (Medium Variety)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 711,
+      "name": "Gourgeist (Small Variety)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 711,
+      "name": "Gourgeist (Large Variety)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 711,
+      "name": "Gourgeist (Jumbo Variety)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 713,
+      "name": "Avalugg",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/713.png",
+      "legendary": false
+    },
+    {
+      "id": 713,
+      "name": "Avalugg (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 715,
+      "name": "Noivern",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/715.png",
+      "legendary": false
+    },
+    {
+      "id": 724,
+      "name": "Decidueye",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/724.png",
+      "legendary": false
+    },
+    {
+      "id": 724,
+      "name": "Decidueye (Hisuian Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 727,
+      "name": "Incineroar",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/727.png",
+      "legendary": false
+    },
+    {
+      "id": 730,
+      "name": "Primarina",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/730.png",
+      "legendary": false
+    },
+    {
+      "id": 733,
+      "name": "Toucannon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/733.png",
+      "legendary": false
+    },
+    {
+      "id": 740,
+      "name": "Crabominable",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/740.png",
+      "legendary": false
+    },
+    {
+      "id": 745,
+      "name": "Lycanroc (Midday Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 745,
+      "name": "Lycanroc (Midnight Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 745,
+      "name": "Lycanroc (Dusk Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 748,
+      "name": "Toxapex",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/748.png",
+      "legendary": false
+    },
+    {
+      "id": 750,
+      "name": "Mudsdale",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/750.png",
+      "legendary": false
+    },
+    {
+      "id": 752,
+      "name": "Araquanid",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/752.png",
+      "legendary": false
+    },
+    {
+      "id": 758,
+      "name": "Salazzle",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/758.png",
+      "legendary": false
+    },
+    {
+      "id": 763,
+      "name": "Tsareena",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/763.png",
+      "legendary": false
+    },
+    {
+      "id": 765,
+      "name": "Oranguru",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/765.png",
+      "legendary": false
+    },
+    {
+      "id": 766,
+      "name": "Passimian",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/766.png",
+      "legendary": false
+    },
+    {
+      "id": 768,
+      "name": "Golisopod",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/768.png",
+      "legendary": false
+    },
+    {
+      "id": 778,
+      "name": "Mimikyu",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/778.png",
+      "legendary": false
+    },
+    {
+      "id": 780,
+      "name": "Drampa",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/780.png",
+      "legendary": false
+    },
+    {
+      "id": 784,
+      "name": "Kommo-o",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/784.png",
+      "legendary": false
+    },
+    {
+      "id": 812,
+      "name": "Rillaboom",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/812.png",
+      "legendary": false
+    },
+    {
+      "id": 815,
+      "name": "Cinderace",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/815.png",
+      "legendary": false
+    },
+    {
+      "id": 818,
+      "name": "Inteleon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/818.png",
+      "legendary": false
+    },
+    {
+      "id": 823,
+      "name": "Corviknight",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/823.png",
+      "legendary": false
+    },
+    {
+      "id": 828,
+      "name": "Thievul",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/828.png",
+      "legendary": false
+    },
+    {
+      "id": 841,
+      "name": "Flapple",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/841.png",
+      "legendary": false
+    },
+    {
+      "id": 842,
+      "name": "Appletun",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/842.png",
+      "legendary": false
+    },
+    {
+      "id": 844,
+      "name": "Sandaconda",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/844.png",
+      "legendary": false
+    },
+    {
+      "id": 849,
+      "name": "Toxtricity (Amped Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 849,
+      "name": "Toxtricity (Low Key Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 853,
+      "name": "Grapploct",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/853.png",
+      "legendary": false
+    },
+    {
+      "id": 855,
+      "name": "Polteageist",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/855.png",
+      "legendary": false
+    },
+    {
+      "id": 858,
+      "name": "Hatterene",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/858.png",
+      "legendary": false
+    },
+    {
+      "id": 861,
+      "name": "Grimmsnarl",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/861.png",
+      "legendary": false
+    },
+    {
+      "id": 863,
+      "name": "Perrserker",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/863.png",
+      "legendary": false
+    },
+    {
+      "id": 865,
+      "name": "Sirfetch’d",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/865.png",
+      "legendary": false
+    },
+    {
+      "id": 866,
+      "name": "Mr. Rime",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/866.png",
+      "legendary": false
+    },
+    {
+      "id": 867,
+      "name": "Runerigus",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/867.png",
+      "legendary": false
+    },
+    {
+      "id": 869,
+      "name": "Alcremie",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/869.png",
+      "legendary": false
+    },
+    {
+      "id": 870,
+      "name": "Falinks",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/870.png",
+      "legendary": false
+    },
+    {
+      "id": 871,
+      "name": "Pincurchin",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/871.png",
+      "legendary": false
+    },
+    {
+      "id": 876,
+      "name": "Indeedee (Male)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 876,
+      "name": "Indeedee (Female)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 877,
+      "name": "Morpeko",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/877.png",
+      "legendary": false
+    },
+    {
+      "id": 887,
+      "name": "Dragapult",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/887.png",
+      "legendary": false
+    },
+    {
+      "id": 894,
+      "name": "Regieleki",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 895,
+      "name": "Regidrago",
+      "image": null,
+      "legendary": true
+    },
+    {
+      "id": 899,
+      "name": "Wyrdeer",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/899.png",
+      "legendary": false
+    },
+    {
+      "id": 900,
+      "name": "Kleavor",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/900.png",
+      "legendary": false
+    },
+    {
+      "id": 902,
+      "name": "Basculegion (Male)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 902,
+      "name": "Basculegion (Female)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 903,
+      "name": "Sneasler",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/903.png",
+      "legendary": false
+    },
+    {
+      "id": 904,
+      "name": "Overqwil",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/904.png",
+      "legendary": false
+    },
+    {
+      "id": 908,
+      "name": "Meowscarada",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/908.png",
+      "legendary": false
+    },
+    {
+      "id": 911,
+      "name": "Skeledirge",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/911.png",
+      "legendary": false
+    },
+    {
+      "id": 914,
+      "name": "Quaquaval",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/914.png",
+      "legendary": false
+    },
+    {
+      "id": 923,
+      "name": "Pawmot",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/923.png",
+      "legendary": false
+    },
+    {
+      "id": 925,
+      "name": "Maushold",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/925.png",
+      "legendary": false
+    },
+    {
+      "id": 930,
+      "name": "Arboliva",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/930.png",
+      "legendary": false
+    },
+    {
+      "id": 931,
+      "name": "Squawkabilly",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/931.png",
+      "legendary": false
+    },
+    {
+      "id": 934,
+      "name": "Garganacl",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/934.png",
+      "legendary": false
+    },
+    {
+      "id": 936,
+      "name": "Armarouge",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/936.png",
+      "legendary": false
+    },
+    {
+      "id": 937,
+      "name": "Ceruledge",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/937.png",
+      "legendary": false
+    },
+    {
+      "id": 939,
+      "name": "Bellibolt",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/939.png",
+      "legendary": false
+    },
+    {
+      "id": 943,
+      "name": "Mabosstiff",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/943.png",
+      "legendary": false
+    },
+    {
+      "id": 945,
+      "name": "Grafaiai",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 952,
+      "name": "Scovillain",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/952.png",
+      "legendary": false
+    },
+    {
+      "id": 956,
+      "name": "Espathra",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/956.png",
+      "legendary": false
+    },
+    {
+      "id": 959,
+      "name": "Tinkaton",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/959.png",
+      "legendary": false
+    },
+    {
+      "id": 964,
+      "name": "Palafin",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/964.png",
+      "legendary": false
+    },
+    {
+      "id": 968,
+      "name": "Orthworm",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/968.png",
+      "legendary": false
+    },
+    {
+      "id": 970,
+      "name": "Glimmora",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/970.png",
+      "legendary": false
+    },
+    {
+      "id": 972,
+      "name": "Houndstone",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/972.png",
+      "legendary": false
+    },
+    {
+      "id": 973,
+      "name": "Flamigo",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 977,
+      "name": "Dondozo",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 978,
+      "name": "Tatsugiri (Curly Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 978,
+      "name": "Tatsugiri (Droopy Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 978,
+      "name": "Tatsugiri (Stretchy Form)",
+      "image": null,
+      "legendary": false
+    },
+    {
+      "id": 979,
+      "name": "Annihilape",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/979.png",
+      "legendary": false
+    },
+    {
+      "id": 981,
+      "name": "Farigiraf",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/981.png",
+      "legendary": false
+    },
+    {
+      "id": 983,
+      "name": "Kingambit",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/983.png",
+      "legendary": false
+    },
+    {
+      "id": 998,
+      "name": "Baxcalibur",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/998.png",
+      "legendary": false
+    },
+    {
+      "id": 1000,
+      "name": "Gholdengo",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/1000.png",
+      "legendary": false
+    },
+    {
+      "id": 1013,
+      "name": "Sinistcha",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/1013.png",
+      "legendary": false
+    },
+    {
+      "id": 1018,
+      "name": "Archaludon",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/1018.png",
+      "legendary": false
+    },
+    {
+      "id": 1019,
+      "name": "Hydrapple",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/sprites@main/champions/icons/1019.png",
+      "legendary": false
+    }
+  ],
+  "items": [
+    {
+      "name": "Cheri Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/cheriberry.png"
+    },
+    {
+      "name": "Chesto Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/chestoberry.png"
+    },
+    {
+      "name": "Pecha Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/pechaberry.png"
+    },
+    {
+      "name": "Rawst Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/rawstberry.png"
+    },
+    {
+      "name": "Aspear Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/aspearberry.png"
+    },
+    {
+      "name": "Leppa Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/leppaberry.png"
+    },
+    {
+      "name": "Oran Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/oranberry.png"
+    },
+    {
+      "name": "Persim Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/persimberry.png"
+    },
+    {
+      "name": "Lum Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/lumberry.png"
+    },
+    {
+      "name": "Sitrus Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/sitrusberry.png"
+    },
+    {
+      "name": "Occa Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/occaberry.png"
+    },
+    {
+      "name": "Passho Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/passhoberry.png"
+    },
+    {
+      "name": "Wacan Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/wacanberry.png"
+    },
+    {
+      "name": "Rindo Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/rindoberry.png"
+    },
+    {
+      "name": "Yache Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/yacheberry.png"
+    },
+    {
+      "name": "Chople Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/chopleberry.png"
+    },
+    {
+      "name": "Kebia Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/kebiaberry.png"
+    },
+    {
+      "name": "Shuca Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/shucaberry.png"
+    },
+    {
+      "name": "Coba Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/cobaberry.png"
+    },
+    {
+      "name": "Payapa Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/payapaberry.png"
+    },
+    {
+      "name": "Tanga Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/tangaberry.png"
+    },
+    {
+      "name": "Charti Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/chartiberry.png"
+    },
+    {
+      "name": "Kasib Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/kasibberry.png"
+    },
+    {
+      "name": "Haban Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/habanberry.png"
+    },
+    {
+      "name": "Colbur Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/colburberry.png"
+    },
+    {
+      "name": "Babiri Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/babiriberry.png"
+    },
+    {
+      "name": "Chilan Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/chilanberry.png"
+    },
+    {
+      "name": "Bright Powder",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/brightpowder.png"
+    },
+    {
+      "name": "White Herb",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/whiteherb.png"
+    },
+    {
+      "name": "Quick Claw",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/quickclaw.png"
+    },
+    {
+      "name": "Mental Herb",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/mentalherb.png"
+    },
+    {
+      "name": "Choice Band",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "King’s Rock",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/kingsrock.png"
+    },
+    {
+      "name": "Silver Powder",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/silverpowder.png"
+    },
+    {
+      "name": "Focus Band",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/focusband.png"
+    },
+    {
+      "name": "Scope Lens",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/scopelens.png"
+    },
+    {
+      "name": "Metal Coat",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/metalcoat.png"
+    },
+    {
+      "name": "Leftovers",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/leftovers.png"
+    },
+    {
+      "name": "Light Ball",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/lightball.png"
+    },
+    {
+      "name": "Soft Sand",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/softsand.png"
+    },
+    {
+      "name": "Hard Stone",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/hardstone.png"
+    },
+    {
+      "name": "Miracle Seed",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/miracleseed.png"
+    },
+    {
+      "name": "Black Glasses",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/blackglasses.png"
+    },
+    {
+      "name": "Black Belt",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/blackbelt.png"
+    },
+    {
+      "name": "Magnet",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/magnet.png"
+    },
+    {
+      "name": "Mystic Water",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/mysticwater.png"
+    },
+    {
+      "name": "Sharp Beak",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/sharpbeak.png"
+    },
+    {
+      "name": "Poison Barb",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/poisonbarb.png"
+    },
+    {
+      "name": "Never-Melt Ice",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/never-meltice.png"
+    },
+    {
+      "name": "Spell Tag",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/spelltag.png"
+    },
+    {
+      "name": "Twisted Spoon",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/twistedspoon.png"
+    },
+    {
+      "name": "Charcoal",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/charcoal.png"
+    },
+    {
+      "name": "Dragon Fang",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/dragonfang.png"
+    },
+    {
+      "name": "Silk Scarf",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/silkscarf.png"
+    },
+    {
+      "name": "Shell Bell",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/shellbell.png"
+    },
+    {
+      "name": "Leek",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/leek.png"
+    },
+    {
+      "name": "Wide Lens",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/widelens.png"
+    },
+    {
+      "name": "Muscle Band",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/muscleband.png"
+    },
+    {
+      "name": "Wise Glasses",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/wiseglasses.png"
+    },
+    {
+      "name": "Expert Belt",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/expertbelt.png"
+    },
+    {
+      "name": "Light Clay",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/lightclay.png"
+    },
+    {
+      "name": "Life Orb",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/lifeorb.png"
+    },
+    {
+      "name": "Toxic Orb",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Flame Orb",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Focus Sash",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/focussash.png"
+    },
+    {
+      "name": "Zoom Lens",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/zoomlens.png"
+    },
+    {
+      "name": "Metronome",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/metronome.png"
+    },
+    {
+      "name": "Iron Ball",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/ironball.png"
+    },
+    {
+      "name": "Icy Rock",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/icyrock.png"
+    },
+    {
+      "name": "Smooth Rock",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/smoothrock.png"
+    },
+    {
+      "name": "Heat Rock",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/heatrock.png"
+    },
+    {
+      "name": "Damp Rock",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/damprock.png"
+    },
+    {
+      "name": "Choice Scarf",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/choicescarf.png"
+    },
+    {
+      "name": "Shed Shell",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/shedshell.png"
+    },
+    {
+      "name": "Big Root",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/bigroot.png"
+    },
+    {
+      "name": "Choice Specs",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Rocky Helmet",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/rockyhelmet.png"
+    },
+    {
+      "name": "Air Balloon",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/airballoon.png"
+    },
+    {
+      "name": "Red Card",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/redcard.png"
+    },
+    {
+      "name": "Binding Band",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/bindingband.png"
+    },
+    {
+      "name": "Eject Button",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/ejectbutton.png"
+    },
+    {
+      "name": "Normal Gem",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/normalgem.png"
+    },
+    {
+      "name": "Weakness Policy",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Assault Vest",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Gengarite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/gengarite.png"
+    },
+    {
+      "name": "Gardevoirite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/gardevoirite.png"
+    },
+    {
+      "name": "Ampharosite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/ampharosite.png"
+    },
+    {
+      "name": "Venusaurite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/venusaurite.png"
+    },
+    {
+      "name": "Charizardite X",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/charizarditex.png"
+    },
+    {
+      "name": "Blastoisinite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/blastoisinite.png"
+    },
+    {
+      "name": "Blazikenite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/blazikenite.png"
+    },
+    {
+      "name": "Medichamite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/medichamite.png"
+    },
+    {
+      "name": "Houndoominite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/houndoominite.png"
+    },
+    {
+      "name": "Aggronite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/aggronite.png"
+    },
+    {
+      "name": "Banettite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/banettite.png"
+    },
+    {
+      "name": "Tyranitarite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/tyranitarite.png"
+    },
+    {
+      "name": "Scizorite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/scizorite.png"
+    },
+    {
+      "name": "Pinsirite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/pinsirite.png"
+    },
+    {
+      "name": "Aerodactylite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/aerodactylite.png"
+    },
+    {
+      "name": "Lucarionite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/lucarionite.png"
+    },
+    {
+      "name": "Abomasite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/abomasite.png"
+    },
+    {
+      "name": "Kangaskhanite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/kangaskhanite.png"
+    },
+    {
+      "name": "Gyaradosite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/gyaradosite.png"
+    },
+    {
+      "name": "Absolite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/absolite.png"
+    },
+    {
+      "name": "Charizardite Y",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/charizarditey.png"
+    },
+    {
+      "name": "Alakazite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/alakazite.png"
+    },
+    {
+      "name": "Heracronite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/heracronite.png"
+    },
+    {
+      "name": "Mawilite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/mawilite.png"
+    },
+    {
+      "name": "Manectite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/manectite.png"
+    },
+    {
+      "name": "Garchompite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/garchompite.png"
+    },
+    {
+      "name": "Latiasite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/latiasite.png"
+    },
+    {
+      "name": "Latiosite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/latiosite.png"
+    },
+    {
+      "name": "Roseli Berry",
+      "category": "berry",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/berries/roseliberry.png"
+    },
+    {
+      "name": "Swampertite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/swampertite.png"
+    },
+    {
+      "name": "Sceptilite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/sceptilite.png"
+    },
+    {
+      "name": "Sablenite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/sablenite.png"
+    },
+    {
+      "name": "Altarianite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/altarianite.png"
+    },
+    {
+      "name": "Galladite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/galladite.png"
+    },
+    {
+      "name": "Audinite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/audinite.png"
+    },
+    {
+      "name": "Metagrossite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/metagrossite.png"
+    },
+    {
+      "name": "Sharpedonite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/sharpedonite.png"
+    },
+    {
+      "name": "Slowbronite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/slowbronite.png"
+    },
+    {
+      "name": "Steelixite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/steelixite.png"
+    },
+    {
+      "name": "Pidgeotite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/pidgeotite.png"
+    },
+    {
+      "name": "Glalitite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/glalitite.png"
+    },
+    {
+      "name": "Cameruptite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/cameruptite.png"
+    },
+    {
+      "name": "Lopunnite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/lopunnite.png"
+    },
+    {
+      "name": "Salamencite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/salamencite.png"
+    },
+    {
+      "name": "Beedrillite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/beedrillite.png"
+    },
+    {
+      "name": "Adrenaline Orb",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Terrain Extender",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/terrainextender.png"
+    },
+    {
+      "name": "Electric Seed",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/electricseed.png"
+    },
+    {
+      "name": "Psychic Seed",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/psychicseed.png"
+    },
+    {
+      "name": "Misty Seed",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/mistyseed.png"
+    },
+    {
+      "name": "Grassy Seed",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/grassyseed.png"
+    },
+    {
+      "name": "Mirror Herb",
+      "category": "held",
+      "image": null
+    },
+    {
+      "name": "Fairy Feather",
+      "category": "held",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/held-items/fairyfeather.png"
+    },
+    {
+      "name": "Clefablite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/clefablite.png"
+    },
+    {
+      "name": "Victreebelite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/victreebelite.png"
+    },
+    {
+      "name": "Starminite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/starminite.png"
+    },
+    {
+      "name": "Dragoninite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/dragoninite.png"
+    },
+    {
+      "name": "Meganiumite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/meganiumite.png"
+    },
+    {
+      "name": "Feraligite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/feraligite.png"
+    },
+    {
+      "name": "Skarmorite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/skarmorite.png"
+    },
+    {
+      "name": "Froslassite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/froslassite.png"
+    },
+    {
+      "name": "Heatranite",
+      "category": "mega",
+      "image": null
+    },
+    {
+      "name": "Emboarite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/emboarite.png"
+    },
+    {
+      "name": "Excadrite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/excadrite.png"
+    },
+    {
+      "name": "Scolipite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/scolipite.png"
+    },
+    {
+      "name": "Scraftinite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/scraftinite.png"
+    },
+    {
+      "name": "Eelektrossite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/eelektrossite.png"
+    },
+    {
+      "name": "Chandelurite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/chandelurite.png"
+    },
+    {
+      "name": "Chesnaughtite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/chesnaughtite.png"
+    },
+    {
+      "name": "Delphoxite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/delphoxite.png"
+    },
+    {
+      "name": "Greninjite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/greninjite.png"
+    },
+    {
+      "name": "Pyroarite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/pyroarite.png"
+    },
+    {
+      "name": "Floettite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/floettite.png"
+    },
+    {
+      "name": "Malamarite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/malamarite.png"
+    },
+    {
+      "name": "Barbaracite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/barbaracite.png"
+    },
+    {
+      "name": "Dragalgite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/dragalgite.png"
+    },
+    {
+      "name": "Hawluchanite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/hawluchanite.png"
+    },
+    {
+      "name": "Drampanite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/drampanite.png"
+    },
+    {
+      "name": "Falinksite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/falinksite.png"
+    },
+    {
+      "name": "Raichunite X",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/raichunitex.png"
+    },
+    {
+      "name": "Raichunite Y",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/raichunitey.png"
+    },
+    {
+      "name": "Chimechite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/chimechite.png"
+    },
+    {
+      "name": "Absolite Z",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/absolitez.png"
+    },
+    {
+      "name": "Staraptite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/staraptite.png"
+    },
+    {
+      "name": "Garchompite Z",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/garchompitez.png"
+    },
+    {
+      "name": "Lucarionite Z",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/lucarionitez.png"
+    },
+    {
+      "name": "Golurkite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/golurkite.png"
+    },
+    {
+      "name": "Meowsticite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/meowsticite.png"
+    },
+    {
+      "name": "Crabominite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/crabominite.png"
+    },
+    {
+      "name": "Golisopite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/golisopite.png"
+    },
+    {
+      "name": "Scovillainite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/scovillainite.png"
+    },
+    {
+      "name": "Baxcalibrite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/baxcalibrite.png"
+    },
+    {
+      "name": "Tatsugirinite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/tatsugirinite.png"
+    },
+    {
+      "name": "Glimmoranite",
+      "category": "mega",
+      "image": "https://cdn.jsdelivr.net/gh/heypikachu/champions@main/items/mega-stones/glimmoranite.png"
+    }
+  ],
+  "moves": [
+    {
+      "name": "Pound"
+    },
+    {
+      "name": "Fire Punch"
+    },
+    {
+      "name": "Ice Punch"
+    },
+    {
+      "name": "Thunder Punch"
+    },
+    {
+      "name": "Guillotine"
+    },
+    {
+      "name": "Swords Dance"
+    },
+    {
+      "name": "Whirlwind"
+    },
+    {
+      "name": "Fly"
+    },
+    {
+      "name": "Bind"
+    },
+    {
+      "name": "Mega Kick"
+    },
+    {
+      "name": "Horn Drill"
+    },
+    {
+      "name": "Body Slam"
+    },
+    {
+      "name": "Wrap"
+    },
+    {
+      "name": "Thrash"
+    },
+    {
+      "name": "Double-Edge"
+    },
+    {
+      "name": "Pin Missile"
+    },
+    {
+      "name": "Bite"
+    },
+    {
+      "name": "Roar"
+    },
+    {
+      "name": "Sing"
+    },
+    {
+      "name": "Disable"
+    },
+    {
+      "name": "Flamethrower"
+    },
+    {
+      "name": "Hydro Pump"
+    },
+    {
+      "name": "Surf"
+    },
+    {
+      "name": "Ice Beam"
+    },
+    {
+      "name": "Blizzard"
+    },
+    {
+      "name": "Hyper Beam"
+    },
+    {
+      "name": "Drill Peck"
+    },
+    {
+      "name": "Low Kick"
+    },
+    {
+      "name": "Counter"
+    },
+    {
+      "name": "Seismic Toss"
+    },
+    {
+      "name": "Leech Seed"
+    },
+    {
+      "name": "Growth"
+    },
+    {
+      "name": "Solar Beam"
+    },
+    {
+      "name": "Poison Powder"
+    },
+    {
+      "name": "Stun Spore"
+    },
+    {
+      "name": "Sleep Powder"
+    },
+    {
+      "name": "Petal Dance"
+    },
+    {
+      "name": "String Shot"
+    },
+    {
+      "name": "Fire Spin"
+    },
+    {
+      "name": "Thunderbolt"
+    },
+    {
+      "name": "Thunder Wave"
+    },
+    {
+      "name": "Thunder"
+    },
+    {
+      "name": "Earthquake"
+    },
+    {
+      "name": "Fissure"
+    },
+    {
+      "name": "Dig"
+    },
+    {
+      "name": "Toxic"
+    },
+    {
+      "name": "Psychic"
+    },
+    {
+      "name": "Hypnosis"
+    },
+    {
+      "name": "Agility"
+    },
+    {
+      "name": "Quick Attack"
+    },
+    {
+      "name": "Night Shade"
+    },
+    {
+      "name": "Screech"
+    },
+    {
+      "name": "Double Team"
+    },
+    {
+      "name": "Recover"
+    },
+    {
+      "name": "Minimize"
+    },
+    {
+      "name": "Confuse Ray"
+    },
+    {
+      "name": "Light Screen"
+    },
+    {
+      "name": "Haze"
+    },
+    {
+      "name": "Reflect"
+    },
+    {
+      "name": "Focus Energy"
+    },
+    {
+      "name": "Self-Destruct"
+    },
+    {
+      "name": "Fire Blast"
+    },
+    {
+      "name": "Waterfall"
+    },
+    {
+      "name": "Amnesia"
+    },
+    {
+      "name": "High Jump Kick"
+    },
+    {
+      "name": "Glare"
+    },
+    {
+      "name": "Leech Life"
+    },
+    {
+      "name": "Sky Attack"
+    },
+    {
+      "name": "Transform"
+    },
+    {
+      "name": "Acid Armor"
+    },
+    {
+      "name": "Crabhammer"
+    },
+    {
+      "name": "Explosion"
+    },
+    {
+      "name": "Rest"
+    },
+    {
+      "name": "Rock Slide"
+    },
+    {
+      "name": "Conversion"
+    },
+    {
+      "name": "Tri Attack"
+    },
+    {
+      "name": "Super Fang"
+    },
+    {
+      "name": "Slash"
+    },
+    {
+      "name": "Substitute"
+    },
+    {
+      "name": "Struggle"
+    },
+    {
+      "name": "Thief"
+    },
+    {
+      "name": "Snore"
+    },
+    {
+      "name": "Curse"
+    },
+    {
+      "name": "Flail"
+    },
+    {
+      "name": "Conversion 2"
+    },
+    {
+      "name": "Cotton Spore"
+    },
+    {
+      "name": "Reversal"
+    },
+    {
+      "name": "Spite"
+    },
+    {
+      "name": "Protect"
+    },
+    {
+      "name": "Mach Punch"
+    },
+    {
+      "name": "Scary Face"
+    },
+    {
+      "name": "Sweet Kiss"
+    },
+    {
+      "name": "Belly Drum"
+    },
+    {
+      "name": "Sludge Bomb"
+    },
+    {
+      "name": "Mud-Slap"
+    },
+    {
+      "name": "Spikes"
+    },
+    {
+      "name": "Zap Cannon"
+    },
+    {
+      "name": "Destiny Bond"
+    },
+    {
+      "name": "Perish Song"
+    },
+    {
+      "name": "Icy Wind"
+    },
+    {
+      "name": "Detect"
+    },
+    {
+      "name": "Bone Rush"
+    },
+    {
+      "name": "Lock-On"
+    },
+    {
+      "name": "Outrage"
+    },
+    {
+      "name": "Sandstorm"
+    },
+    {
+      "name": "Giga Drain"
+    },
+    {
+      "name": "Endure"
+    },
+    {
+      "name": "Charm"
+    },
+    {
+      "name": "Swagger"
+    },
+    {
+      "name": "Milk Drink"
+    },
+    {
+      "name": "Steel Wing"
+    },
+    {
+      "name": "Mean Look"
+    },
+    {
+      "name": "Attract"
+    },
+    {
+      "name": "Sleep Talk"
+    },
+    {
+      "name": "Heal Bell"
+    },
+    {
+      "name": "Safeguard"
+    },
+    {
+      "name": "Pain Split"
+    },
+    {
+      "name": "Dynamic Punch"
+    },
+    {
+      "name": "Megahorn"
+    },
+    {
+      "name": "Baton Pass"
+    },
+    {
+      "name": "Encore"
+    },
+    {
+      "name": "Rapid Spin"
+    },
+    {
+      "name": "Sweet Scent"
+    },
+    {
+      "name": "Iron Tail"
+    },
+    {
+      "name": "Morning Sun"
+    },
+    {
+      "name": "Synthesis"
+    },
+    {
+      "name": "Moonlight"
+    },
+    {
+      "name": "Cross Chop"
+    },
+    {
+      "name": "Rain Dance"
+    },
+    {
+      "name": "Sunny Day"
+    },
+    {
+      "name": "Crunch"
+    },
+    {
+      "name": "Mirror Coat"
+    },
+    {
+      "name": "Psych Up"
+    },
+    {
+      "name": "Extreme Speed"
+    },
+    {
+      "name": "Ancient Power"
+    },
+    {
+      "name": "Shadow Ball"
+    },
+    {
+      "name": "Future Sight"
+    },
+    {
+      "name": "Whirlpool"
+    },
+    {
+      "name": "Beat Up"
+    },
+    {
+      "name": "Fake Out"
+    },
+    {
+      "name": "Uproar"
+    },
+    {
+      "name": "Stockpile"
+    },
+    {
+      "name": "Spit Up"
+    },
+    {
+      "name": "Swallow"
+    },
+    {
+      "name": "Heat Wave"
+    },
+    {
+      "name": "Torment"
+    },
+    {
+      "name": "Flatter"
+    },
+    {
+      "name": "Will-O-Wisp"
+    },
+    {
+      "name": "Memento"
+    },
+    {
+      "name": "Facade"
+    },
+    {
+      "name": "Focus Punch"
+    },
+    {
+      "name": "Follow Me"
+    },
+    {
+      "name": "Charge"
+    },
+    {
+      "name": "Taunt"
+    },
+    {
+      "name": "Helping Hand"
+    },
+    {
+      "name": "Trick"
+    },
+    {
+      "name": "Role Play"
+    },
+    {
+      "name": "Wish"
+    },
+    {
+      "name": "Ingrain"
+    },
+    {
+      "name": "Superpower"
+    },
+    {
+      "name": "Recycle"
+    },
+    {
+      "name": "Brick Break"
+    },
+    {
+      "name": "Yawn"
+    },
+    {
+      "name": "Knock Off"
+    },
+    {
+      "name": "Endeavor"
+    },
+    {
+      "name": "Eruption"
+    },
+    {
+      "name": "Skill Swap"
+    },
+    {
+      "name": "Imprison"
+    },
+    {
+      "name": "Dive"
+    },
+    {
+      "name": "Luster Purge"
+    },
+    {
+      "name": "Mist Ball"
+    },
+    {
+      "name": "Feather Dance"
+    },
+    {
+      "name": "Teeter Dance"
+    },
+    {
+      "name": "Blaze Kick"
+    },
+    {
+      "name": "Slack Off"
+    },
+    {
+      "name": "Hyper Voice"
+    },
+    {
+      "name": "Poison Fang"
+    },
+    {
+      "name": "Crush Claw"
+    },
+    {
+      "name": "Blast Burn"
+    },
+    {
+      "name": "Hydro Cannon"
+    },
+    {
+      "name": "Meteor Mash"
+    },
+    {
+      "name": "Weather Ball"
+    },
+    {
+      "name": "Fake Tears"
+    },
+    {
+      "name": "Air Cutter"
+    },
+    {
+      "name": "Overheat"
+    },
+    {
+      "name": "Rock Tomb"
+    },
+    {
+      "name": "Metal Sound"
+    },
+    {
+      "name": "Tickle"
+    },
+    {
+      "name": "Cosmic Power"
+    },
+    {
+      "name": "Water Spout"
+    },
+    {
+      "name": "Shadow Punch"
+    },
+    {
+      "name": "Extrasensory"
+    },
+    {
+      "name": "Sand Tomb"
+    },
+    {
+      "name": "Sheer Cold"
+    },
+    {
+      "name": "Muddy Water"
+    },
+    {
+      "name": "Bullet Seed"
+    },
+    {
+      "name": "Aerial Ace"
+    },
+    {
+      "name": "Icicle Spear"
+    },
+    {
+      "name": "Iron Defense"
+    },
+    {
+      "name": "Block"
+    },
+    {
+      "name": "Howl"
+    },
+    {
+      "name": "Dragon Claw"
+    },
+    {
+      "name": "Frenzy Plant"
+    },
+    {
+      "name": "Bulk Up"
+    },
+    {
+      "name": "Bounce"
+    },
+    {
+      "name": "Mud Shot"
+    },
+    {
+      "name": "Covet"
+    },
+    {
+      "name": "Volt Tackle"
+    },
+    {
+      "name": "Calm Mind"
+    },
+    {
+      "name": "Leaf Blade"
+    },
+    {
+      "name": "Dragon Dance"
+    },
+    {
+      "name": "Rock Blast"
+    },
+    {
+      "name": "Water Pulse"
+    },
+    {
+      "name": "Roost"
+    },
+    {
+      "name": "Gravity"
+    },
+    {
+      "name": "Hammer Arm"
+    },
+    {
+      "name": "Gyro Ball"
+    },
+    {
+      "name": "Healing Wish"
+    },
+    {
+      "name": "Feint"
+    },
+    {
+      "name": "Pluck"
+    },
+    {
+      "name": "Tailwind"
+    },
+    {
+      "name": "Acupressure"
+    },
+    {
+      "name": "Metal Burst"
+    },
+    {
+      "name": "U-turn"
+    },
+    {
+      "name": "Close Combat"
+    },
+    {
+      "name": "Payback"
+    },
+    {
+      "name": "Assurance"
+    },
+    {
+      "name": "Fling"
+    },
+    {
+      "name": "Power Trick"
+    },
+    {
+      "name": "Gastro Acid"
+    },
+    {
+      "name": "Copycat"
+    },
+    {
+      "name": "Power Swap"
+    },
+    {
+      "name": "Guard Swap"
+    },
+    {
+      "name": "Last Resort"
+    },
+    {
+      "name": "Worry Seed"
+    },
+    {
+      "name": "Sucker Punch"
+    },
+    {
+      "name": "Toxic Spikes"
+    },
+    {
+      "name": "Aqua Ring"
+    },
+    {
+      "name": "Magnet Rise"
+    },
+    {
+      "name": "Flare Blitz"
+    },
+    {
+      "name": "Aura Sphere"
+    },
+    {
+      "name": "Rock Polish"
+    },
+    {
+      "name": "Poison Jab"
+    },
+    {
+      "name": "Dark Pulse"
+    },
+    {
+      "name": "Night Slash"
+    },
+    {
+      "name": "Aqua Tail"
+    },
+    {
+      "name": "Seed Bomb"
+    },
+    {
+      "name": "Air Slash"
+    },
+    {
+      "name": "X-Scissor"
+    },
+    {
+      "name": "Bug Buzz"
+    },
+    {
+      "name": "Dragon Pulse"
+    },
+    {
+      "name": "Dragon Rush"
+    },
+    {
+      "name": "Power Gem"
+    },
+    {
+      "name": "Drain Punch"
+    },
+    {
+      "name": "Vacuum Wave"
+    },
+    {
+      "name": "Focus Blast"
+    },
+    {
+      "name": "Energy Ball"
+    },
+    {
+      "name": "Brave Bird"
+    },
+    {
+      "name": "Earth Power"
+    },
+    {
+      "name": "Switcheroo"
+    },
+    {
+      "name": "Giga Impact"
+    },
+    {
+      "name": "Nasty Plot"
+    },
+    {
+      "name": "Bullet Punch"
+    },
+    {
+      "name": "Avalanche"
+    },
+    {
+      "name": "Ice Shard"
+    },
+    {
+      "name": "Shadow Claw"
+    },
+    {
+      "name": "Thunder Fang"
+    },
+    {
+      "name": "Ice Fang"
+    },
+    {
+      "name": "Fire Fang"
+    },
+    {
+      "name": "Shadow Sneak"
+    },
+    {
+      "name": "Psycho Cut"
+    },
+    {
+      "name": "Zen Headbutt"
+    },
+    {
+      "name": "Flash Cannon"
+    },
+    {
+      "name": "Defog"
+    },
+    {
+      "name": "Trick Room"
+    },
+    {
+      "name": "Draco Meteor"
+    },
+    {
+      "name": "Discharge"
+    },
+    {
+      "name": "Lava Plume"
+    },
+    {
+      "name": "Leaf Storm"
+    },
+    {
+      "name": "Power Whip"
+    },
+    {
+      "name": "Rock Wrecker"
+    },
+    {
+      "name": "Cross Poison"
+    },
+    {
+      "name": "Gunk Shot"
+    },
+    {
+      "name": "Iron Head"
+    },
+    {
+      "name": "Stone Edge"
+    },
+    {
+      "name": "Stealth Rock"
+    },
+    {
+      "name": "Grass Knot"
+    },
+    {
+      "name": "Bug Bite"
+    },
+    {
+      "name": "Charge Beam"
+    },
+    {
+      "name": "Wood Hammer"
+    },
+    {
+      "name": "Aqua Jet"
+    },
+    {
+      "name": "Head Smash"
+    },
+    {
+      "name": "Double Hit"
+    },
+    {
+      "name": "Crush Grip"
+    },
+    {
+      "name": "Magma Storm"
+    },
+    {
+      "name": "Wide Guard"
+    },
+    {
+      "name": "Guard Split"
+    },
+    {
+      "name": "Power Split"
+    },
+    {
+      "name": "Wonder Room"
+    },
+    {
+      "name": "Psyshock"
+    },
+    {
+      "name": "Venoshock"
+    },
+    {
+      "name": "Rage Powder"
+    },
+    {
+      "name": "Magic Room"
+    },
+    {
+      "name": "Smack Down"
+    },
+    {
+      "name": "Storm Throw"
+    },
+    {
+      "name": "Sludge Wave"
+    },
+    {
+      "name": "Quiver Dance"
+    },
+    {
+      "name": "Heavy Slam"
+    },
+    {
+      "name": "Electro Ball"
+    },
+    {
+      "name": "Soak"
+    },
+    {
+      "name": "Flame Charge"
+    },
+    {
+      "name": "Coil"
+    },
+    {
+      "name": "Low Sweep"
+    },
+    {
+      "name": "Acid Spray"
+    },
+    {
+      "name": "Foul Play"
+    },
+    {
+      "name": "Simple Beam"
+    },
+    {
+      "name": "Entrainment"
+    },
+    {
+      "name": "After You"
+    },
+    {
+      "name": "Round"
+    },
+    {
+      "name": "Clear Smog"
+    },
+    {
+      "name": "Stored Power"
+    },
+    {
+      "name": "Quick Guard"
+    },
+    {
+      "name": "Ally Switch"
+    },
+    {
+      "name": "Scald"
+    },
+    {
+      "name": "Shell Smash"
+    },
+    {
+      "name": "Heal Pulse"
+    },
+    {
+      "name": "Hex"
+    },
+    {
+      "name": "Shift Gear"
+    },
+    {
+      "name": "Circle Throw"
+    },
+    {
+      "name": "Quash"
+    },
+    {
+      "name": "Acrobatics"
+    },
+    {
+      "name": "Reflect Type"
+    },
+    {
+      "name": "Final Gambit"
+    },
+    {
+      "name": "Inferno"
+    },
+    {
+      "name": "Volt Switch"
+    },
+    {
+      "name": "Struggle Bug"
+    },
+    {
+      "name": "Bulldoze"
+    },
+    {
+      "name": "Frost Breath"
+    },
+    {
+      "name": "Dragon Tail"
+    },
+    {
+      "name": "Electroweb"
+    },
+    {
+      "name": "Wild Charge"
+    },
+    {
+      "name": "Drill Run"
+    },
+    {
+      "name": "Horn Leech"
+    },
+    {
+      "name": "Sacred Sword"
+    },
+    {
+      "name": "Razor Shell"
+    },
+    {
+      "name": "Heat Crash"
+    },
+    {
+      "name": "Cotton Guard"
+    },
+    {
+      "name": "Night Daze"
+    },
+    {
+      "name": "Tail Slap"
+    },
+    {
+      "name": "Hurricane"
+    },
+    {
+      "name": "Fiery Dance"
+    },
+    {
+      "name": "Snarl"
+    },
+    {
+      "name": "Icicle Crash"
+    },
+    {
+      "name": "Flying Press"
+    },
+    {
+      "name": "Belch"
+    },
+    {
+      "name": "Sticky Web"
+    },
+    {
+      "name": "Fell Stinger"
+    },
+    {
+      "name": "Phantom Force"
+    },
+    {
+      "name": "Trick-or-Treat"
+    },
+    {
+      "name": "Noble Roar"
+    },
+    {
+      "name": "Parabolic Charge"
+    },
+    {
+      "name": "Forest’s Curse"
+    },
+    {
+      "name": "Petal Blizzard"
+    },
+    {
+      "name": "Freeze-Dry"
+    },
+    {
+      "name": "Parting Shot"
+    },
+    {
+      "name": "Topsy-Turvy"
+    },
+    {
+      "name": "Draining Kiss"
+    },
+    {
+      "name": "Grassy Terrain"
+    },
+    {
+      "name": "Misty Terrain"
+    },
+    {
+      "name": "Electrify"
+    },
+    {
+      "name": "Play Rough"
+    },
+    {
+      "name": "Moonblast"
+    },
+    {
+      "name": "Boomburst"
+    },
+    {
+      "name": "Fairy Lock"
+    },
+    {
+      "name": "King’s Shield"
+    },
+    {
+      "name": "Water Shuriken"
+    },
+    {
+      "name": "Mystical Fire"
+    },
+    {
+      "name": "Spiky Shield"
+    },
+    {
+      "name": "Aromatic Mist"
+    },
+    {
+      "name": "Eerie Impulse"
+    },
+    {
+      "name": "Magnetic Flux"
+    },
+    {
+      "name": "Electric Terrain"
+    },
+    {
+      "name": "Dazzling Gleam"
+    },
+    {
+      "name": "Baby-Doll Eyes"
+    },
+    {
+      "name": "Nuzzle"
+    },
+    {
+      "name": "Infestation"
+    },
+    {
+      "name": "Light of Ruin"
+    },
+    {
+      "name": "First Impression"
+    },
+    {
+      "name": "Baneful Bunker"
+    },
+    {
+      "name": "Spirit Shackle"
+    },
+    {
+      "name": "Darkest Lariat"
+    },
+    {
+      "name": "Sparkling Aria"
+    },
+    {
+      "name": "Ice Hammer"
+    },
+    {
+      "name": "High Horsepower"
+    },
+    {
+      "name": "Strength Sap"
+    },
+    {
+      "name": "Solar Blade"
+    },
+    {
+      "name": "Toxic Thread"
+    },
+    {
+      "name": "Throat Chop"
+    },
+    {
+      "name": "Pollen Puff"
+    },
+    {
+      "name": "Psychic Terrain"
+    },
+    {
+      "name": "Lunge"
+    },
+    {
+      "name": "Fire Lash"
+    },
+    {
+      "name": "Power Trip"
+    },
+    {
+      "name": "Burn Up"
+    },
+    {
+      "name": "Speed Swap"
+    },
+    {
+      "name": "Smart Strike"
+    },
+    {
+      "name": "Trop Kick"
+    },
+    {
+      "name": "Instruct"
+    },
+    {
+      "name": "Beak Blast"
+    },
+    {
+      "name": "Clanging Scales"
+    },
+    {
+      "name": "Brutal Swing"
+    },
+    {
+      "name": "Aurora Veil"
+    },
+    {
+      "name": "Psychic Fangs"
+    },
+    {
+      "name": "Stomping Tantrum"
+    },
+    {
+      "name": "Accelerock"
+    },
+    {
+      "name": "Liquidation"
+    },
+    {
+      "name": "Tearful Look"
+    },
+    {
+      "name": "Zing Zap"
+    },
+    {
+      "name": "Snipe Shot"
+    },
+    {
+      "name": "Jaw Lock"
+    },
+    {
+      "name": "Stuff Cheeks"
+    },
+    {
+      "name": "No Retreat"
+    },
+    {
+      "name": "Magic Powder"
+    },
+    {
+      "name": "Dragon Darts"
+    },
+    {
+      "name": "Teatime"
+    },
+    {
+      "name": "Octolock"
+    },
+    {
+      "name": "Court Change"
+    },
+    {
+      "name": "Clangorous Soul"
+    },
+    {
+      "name": "Body Press"
+    },
+    {
+      "name": "Decorate"
+    },
+    {
+      "name": "Drum Beating"
+    },
+    {
+      "name": "Snap Trap"
+    },
+    {
+      "name": "Pyro Ball"
+    },
+    {
+      "name": "Aura Wheel"
+    },
+    {
+      "name": "Breaking Swipe"
+    },
+    {
+      "name": "Overdrive"
+    },
+    {
+      "name": "Apple Acid"
+    },
+    {
+      "name": "Grav Apple"
+    },
+    {
+      "name": "Spirit Break"
+    },
+    {
+      "name": "Life Dew"
+    },
+    {
+      "name": "Meteor Assault"
+    },
+    {
+      "name": "Steel Beam"
+    },
+    {
+      "name": "Expanding Force"
+    },
+    {
+      "name": "Steel Roller"
+    },
+    {
+      "name": "Scale Shot"
+    },
+    {
+      "name": "Meteor Beam"
+    },
+    {
+      "name": "Shell Side Arm"
+    },
+    {
+      "name": "Misty Explosion"
+    },
+    {
+      "name": "Grassy Glide"
+    },
+    {
+      "name": "Rising Voltage"
+    },
+    {
+      "name": "Terrain Pulse"
+    },
+    {
+      "name": "Skitter Smack"
+    },
+    {
+      "name": "Burning Jealousy"
+    },
+    {
+      "name": "Lash Out"
+    },
+    {
+      "name": "Poltergeist"
+    },
+    {
+      "name": "Corrosive Gas"
+    },
+    {
+      "name": "Coaching"
+    },
+    {
+      "name": "Flip Turn"
+    },
+    {
+      "name": "Triple Axel"
+    },
+    {
+      "name": "Dual Wingbeat"
+    },
+    {
+      "name": "Scorching Sands"
+    },
+    {
+      "name": "Thunder Cage"
+    },
+    {
+      "name": "Dragon Energy"
+    },
+    {
+      "name": "Eerie Spell"
+    },
+    {
+      "name": "Dire Claw"
+    },
+    {
+      "name": "Psyshield Bash"
+    },
+    {
+      "name": "Stone Axe"
+    },
+    {
+      "name": "Raging Fury"
+    },
+    {
+      "name": "Wave Crash"
+    },
+    {
+      "name": "Mountain Gale"
+    },
+    {
+      "name": "Headlong Rush"
+    },
+    {
+      "name": "Barb Barrage"
+    },
+    {
+      "name": "Bitter Malice"
+    },
+    {
+      "name": "Shelter"
+    },
+    {
+      "name": "Triple Arrows"
+    },
+    {
+      "name": "Infernal Parade"
+    },
+    {
+      "name": "Ceaseless Edge"
+    },
+    {
+      "name": "Axe Kick"
+    },
+    {
+      "name": "Last Respects"
+    },
+    {
+      "name": "Lumina Crash"
+    },
+    {
+      "name": "Order Up"
+    },
+    {
+      "name": "Jet Punch"
+    },
+    {
+      "name": "Spicy Extract"
+    },
+    {
+      "name": "Population Bomb"
+    },
+    {
+      "name": "Ice Spinner"
+    },
+    {
+      "name": "Glaive Rush"
+    },
+    {
+      "name": "Revival Blessing"
+    },
+    {
+      "name": "Salt Cure"
+    },
+    {
+      "name": "Mortal Spin"
+    },
+    {
+      "name": "Doodle"
+    },
+    {
+      "name": "Kowtow Cleave"
+    },
+    {
+      "name": "Flower Trick"
+    },
+    {
+      "name": "Torch Song"
+    },
+    {
+      "name": "Aqua Step"
+    },
+    {
+      "name": "Raging Bull"
+    },
+    {
+      "name": "Make It Rain"
+    },
+    {
+      "name": "Shed Tail"
+    },
+    {
+      "name": "Chilly Reception"
+    },
+    {
+      "name": "Tidy Up"
+    },
+    {
+      "name": "Snowscape"
+    },
+    {
+      "name": "Pounce"
+    },
+    {
+      "name": "Trailblaze"
+    },
+    {
+      "name": "Chilling Water"
+    },
+    {
+      "name": "Twin Beam"
+    },
+    {
+      "name": "Rage Fist"
+    },
+    {
+      "name": "Armor Cannon"
+    },
+    {
+      "name": "Bitter Blade"
+    },
+    {
+      "name": "Double Shock"
+    },
+    {
+      "name": "Gigaton Hammer"
+    },
+    {
+      "name": "Comeuppance"
+    },
+    {
+      "name": "Aqua Cutter"
+    },
+    {
+      "name": "Matcha Gotcha"
+    },
+    {
+      "name": "Syrup Bomb"
+    },
+    {
+      "name": "Electro Shot"
+    },
+    {
+      "name": "Fickle Beam"
+    },
+    {
+      "name": "Hard Press"
+    },
+    {
+      "name": "Dragon Cheer"
+    },
+    {
+      "name": "Alluring Voice"
+    },
+    {
+      "name": "Temper Flare"
+    },
+    {
+      "name": "Supercell Slam"
+    },
+    {
+      "name": "Psychic Noise"
+    },
+    {
+      "name": "Upper Hand"
+    }
+  ],
+  "notes": {
+    "pokemon": "Distinct named entries from official eligibility list. Identical name/number entries consolidated; not a separate list of Mega Evolutions.",
+    "items": "Official held-item eligibility list; categories are editorial.",
+    "moves": "Official eligible-move names only; per-species learnsets and move effects are not asserted."
+  }
+}
