@@ -1,0 +1,1330 @@
+{
+  "schema": 1,
+  "scope": "Champions item catalog and Battle Pass M-1 through M-9; source images linked by the pages, not an exhaustive game dump",
+  "status": "source URLs located; PNG files must be validated on import",
+  "sources": [
+    "https://www.serebii.net/pokemonchampions/items.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-1.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-2.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-3.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-4.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-5.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-6.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-7.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-8.shtml",
+    "https://serebii.net/pokemonchampions/battlepass/seasonm-9.shtml"
+  ],
+  "counts": {
+    "berries": 28,
+    "held-items": 57,
+    "mega-stones": 84,
+    "outfits": 59,
+    "pokemon": 27,
+    "resources": 4,
+    "tickets": 31,
+    "trainer-icons": 30
+  },
+  "m9": [
+    "items/resources/quick-coupon.png",
+    "items/pokemon/380.png",
+    "items/resources/teammate-ticket.png",
+    "items/mega-stones/latiasite.png",
+    "items/resources/training-ticket.png",
+    "items/trainer-icons/latias.png",
+    "items/pokemon/381.png",
+    "items/mega-stones/latiosite.png",
+    "items/trainer-icons/latios.png",
+    "items/outfits/urbain-sneakers-red-blue.png",
+    "items/outfits/urbain-track-pants-white.png",
+    "items/outfits/rival-satchel-blue.png",
+    "items/pokemon/978.png",
+    "items/outfits/urbain-shirt-blue.png",
+    "items/mega-stones/tatsugirinite.png",
+    "items/outfits/rival-jacket-beige.png",
+    "items/trainer-icons/tatsugiri.png",
+    "items/outfits/urbain-style-short-cut.png",
+    "items/resources/vp.png"
+  ],
+  "assets": [
+    {
+      "path": "items/berries/aspearberry.png",
+      "source": "https://serebii.net/itemdex/sprites/aspearberry.png"
+    },
+    {
+      "path": "items/berries/babiriberry.png",
+      "source": "https://serebii.net/itemdex/sprites/babiriberry.png"
+    },
+    {
+      "path": "items/berries/chartiberry.png",
+      "source": "https://serebii.net/itemdex/sprites/chartiberry.png"
+    },
+    {
+      "path": "items/berries/cheriberry.png",
+      "source": "https://serebii.net/itemdex/sprites/cheriberry.png"
+    },
+    {
+      "path": "items/berries/chestoberry.png",
+      "source": "https://serebii.net/itemdex/sprites/chestoberry.png"
+    },
+    {
+      "path": "items/berries/chilanberry.png",
+      "source": "https://serebii.net/itemdex/sprites/chilanberry.png"
+    },
+    {
+      "path": "items/berries/chopleberry.png",
+      "source": "https://serebii.net/itemdex/sprites/chopleberry.png"
+    },
+    {
+      "path": "items/berries/cobaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/cobaberry.png"
+    },
+    {
+      "path": "items/berries/colburberry.png",
+      "source": "https://serebii.net/itemdex/sprites/colburberry.png"
+    },
+    {
+      "path": "items/berries/habanberry.png",
+      "source": "https://serebii.net/itemdex/sprites/habanberry.png"
+    },
+    {
+      "path": "items/berries/kasibberry.png",
+      "source": "https://serebii.net/itemdex/sprites/kasibberry.png"
+    },
+    {
+      "path": "items/berries/kebiaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/kebiaberry.png"
+    },
+    {
+      "path": "items/berries/leppaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/leppaberry.png"
+    },
+    {
+      "path": "items/berries/lumberry.png",
+      "source": "https://serebii.net/itemdex/sprites/lumberry.png"
+    },
+    {
+      "path": "items/berries/occaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/occaberry.png"
+    },
+    {
+      "path": "items/berries/oranberry.png",
+      "source": "https://serebii.net/itemdex/sprites/oranberry.png"
+    },
+    {
+      "path": "items/berries/passhoberry.png",
+      "source": "https://serebii.net/itemdex/sprites/passhoberry.png"
+    },
+    {
+      "path": "items/berries/payapaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/payapaberry.png"
+    },
+    {
+      "path": "items/berries/pechaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/pechaberry.png"
+    },
+    {
+      "path": "items/berries/persimberry.png",
+      "source": "https://serebii.net/itemdex/sprites/persimberry.png"
+    },
+    {
+      "path": "items/berries/rawstberry.png",
+      "source": "https://serebii.net/itemdex/sprites/rawstberry.png"
+    },
+    {
+      "path": "items/berries/rindoberry.png",
+      "source": "https://serebii.net/itemdex/sprites/rindoberry.png"
+    },
+    {
+      "path": "items/berries/roseliberry.png",
+      "source": "https://serebii.net/itemdex/sprites/roseliberry.png"
+    },
+    {
+      "path": "items/berries/shucaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/shucaberry.png"
+    },
+    {
+      "path": "items/berries/sitrusberry.png",
+      "source": "https://serebii.net/itemdex/sprites/sitrusberry.png"
+    },
+    {
+      "path": "items/berries/tangaberry.png",
+      "source": "https://serebii.net/itemdex/sprites/tangaberry.png"
+    },
+    {
+      "path": "items/berries/wacanberry.png",
+      "source": "https://serebii.net/itemdex/sprites/wacanberry.png"
+    },
+    {
+      "path": "items/berries/yacheberry.png",
+      "source": "https://serebii.net/itemdex/sprites/yacheberry.png"
+    },
+    {
+      "path": "items/held-items/airballoon.png",
+      "source": "https://serebii.net/itemdex/sprites/airballoon.png"
+    },
+    {
+      "path": "items/held-items/bigroot.png",
+      "source": "https://serebii.net/itemdex/sprites/bigroot.png"
+    },
+    {
+      "path": "items/held-items/bindingband.png",
+      "source": "https://serebii.net/itemdex/sprites/bindingband.png"
+    },
+    {
+      "path": "items/held-items/blackbelt.png",
+      "source": "https://serebii.net/itemdex/sprites/blackbelt.png"
+    },
+    {
+      "path": "items/held-items/blackglasses.png",
+      "source": "https://serebii.net/itemdex/sprites/blackglasses.png"
+    },
+    {
+      "path": "items/held-items/brightpowder.png",
+      "source": "https://serebii.net/itemdex/sprites/brightpowder.png"
+    },
+    {
+      "path": "items/held-items/charcoal.png",
+      "source": "https://serebii.net/itemdex/sprites/charcoal.png"
+    },
+    {
+      "path": "items/held-items/choicescarf.png",
+      "source": "https://serebii.net/itemdex/sprites/choicescarf.png"
+    },
+    {
+      "path": "items/held-items/damprock.png",
+      "source": "https://serebii.net/itemdex/sprites/damprock.png"
+    },
+    {
+      "path": "items/held-items/dragonfang.png",
+      "source": "https://serebii.net/itemdex/sprites/dragonfang.png"
+    },
+    {
+      "path": "items/held-items/ejectbutton.png",
+      "source": "https://serebii.net/itemdex/sprites/ejectbutton.png"
+    },
+    {
+      "path": "items/held-items/electricseed.png",
+      "source": "https://serebii.net/itemdex/sprites/electricseed.png"
+    },
+    {
+      "path": "items/held-items/expertbelt.png",
+      "source": "https://serebii.net/itemdex/sprites/expertbelt.png"
+    },
+    {
+      "path": "items/held-items/fairyfeather.png",
+      "source": "https://serebii.net/itemdex/sprites/fairyfeather.png"
+    },
+    {
+      "path": "items/held-items/focusband.png",
+      "source": "https://serebii.net/itemdex/sprites/focusband.png"
+    },
+    {
+      "path": "items/held-items/focussash.png",
+      "source": "https://serebii.net/itemdex/sprites/focussash.png"
+    },
+    {
+      "path": "items/held-items/grassyseed.png",
+      "source": "https://serebii.net/itemdex/sprites/grassyseed.png"
+    },
+    {
+      "path": "items/held-items/hardstone.png",
+      "source": "https://serebii.net/itemdex/sprites/hardstone.png"
+    },
+    {
+      "path": "items/held-items/heatrock.png",
+      "source": "https://serebii.net/itemdex/sprites/heatrock.png"
+    },
+    {
+      "path": "items/held-items/icyrock.png",
+      "source": "https://serebii.net/itemdex/sprites/icyrock.png"
+    },
+    {
+      "path": "items/held-items/ironball.png",
+      "source": "https://serebii.net/itemdex/sprites/ironball.png"
+    },
+    {
+      "path": "items/held-items/kingsrock.png",
+      "source": "https://serebii.net/itemdex/sprites/king'srock.png"
+    },
+    {
+      "path": "items/held-items/leek.png",
+      "source": "https://serebii.net/itemdex/sprites/leek.png"
+    },
+    {
+      "path": "items/held-items/leftovers.png",
+      "source": "https://serebii.net/itemdex/sprites/leftovers.png"
+    },
+    {
+      "path": "items/held-items/lifeorb.png",
+      "source": "https://serebii.net/itemdex/sprites/lifeorb.png"
+    },
+    {
+      "path": "items/held-items/lightball.png",
+      "source": "https://serebii.net/itemdex/sprites/lightball.png"
+    },
+    {
+      "path": "items/held-items/lightclay.png",
+      "source": "https://serebii.net/itemdex/sprites/lightclay.png"
+    },
+    {
+      "path": "items/held-items/magnet.png",
+      "source": "https://serebii.net/itemdex/sprites/magnet.png"
+    },
+    {
+      "path": "items/held-items/mentalherb.png",
+      "source": "https://serebii.net/itemdex/sprites/mentalherb.png"
+    },
+    {
+      "path": "items/held-items/metalcoat.png",
+      "source": "https://serebii.net/itemdex/sprites/metalcoat.png"
+    },
+    {
+      "path": "items/held-items/metronome.png",
+      "source": "https://serebii.net/itemdex/sprites/metronome.png"
+    },
+    {
+      "path": "items/held-items/miracleseed.png",
+      "source": "https://serebii.net/itemdex/sprites/miracleseed.png"
+    },
+    {
+      "path": "items/held-items/mistyseed.png",
+      "source": "https://serebii.net/itemdex/sprites/mistyseed.png"
+    },
+    {
+      "path": "items/held-items/muscleband.png",
+      "source": "https://serebii.net/itemdex/sprites/muscleband.png"
+    },
+    {
+      "path": "items/held-items/mysticwater.png",
+      "source": "https://serebii.net/itemdex/sprites/mysticwater.png"
+    },
+    {
+      "path": "items/held-items/never-meltice.png",
+      "source": "https://serebii.net/itemdex/sprites/never-meltice.png"
+    },
+    {
+      "path": "items/held-items/normalgem.png",
+      "source": "https://serebii.net/itemdex/sprites/normalgem.png"
+    },
+    {
+      "path": "items/held-items/poisonbarb.png",
+      "source": "https://serebii.net/itemdex/sprites/poisonbarb.png"
+    },
+    {
+      "path": "items/held-items/psychicseed.png",
+      "source": "https://serebii.net/itemdex/sprites/psychicseed.png"
+    },
+    {
+      "path": "items/held-items/quickclaw.png",
+      "source": "https://serebii.net/itemdex/sprites/quickclaw.png"
+    },
+    {
+      "path": "items/held-items/redcard.png",
+      "source": "https://serebii.net/itemdex/sprites/redcard.png"
+    },
+    {
+      "path": "items/held-items/rockyhelmet.png",
+      "source": "https://serebii.net/itemdex/sprites/rockyhelmet.png"
+    },
+    {
+      "path": "items/held-items/scopelens.png",
+      "source": "https://serebii.net/itemdex/sprites/scopelens.png"
+    },
+    {
+      "path": "items/held-items/sharpbeak.png",
+      "source": "https://serebii.net/itemdex/sprites/sharpbeak.png"
+    },
+    {
+      "path": "items/held-items/shedshell.png",
+      "source": "https://serebii.net/itemdex/sprites/shedshell.png"
+    },
+    {
+      "path": "items/held-items/shellbell.png",
+      "source": "https://serebii.net/itemdex/sprites/shellbell.png"
+    },
+    {
+      "path": "items/held-items/silkscarf.png",
+      "source": "https://serebii.net/itemdex/sprites/silkscarf.png"
+    },
+    {
+      "path": "items/held-items/silverpowder.png",
+      "source": "https://serebii.net/itemdex/sprites/silverpowder.png"
+    },
+    {
+      "path": "items/held-items/smoothrock.png",
+      "source": "https://serebii.net/itemdex/sprites/smoothrock.png"
+    },
+    {
+      "path": "items/held-items/softsand.png",
+      "source": "https://serebii.net/itemdex/sprites/softsand.png"
+    },
+    {
+      "path": "items/held-items/spelltag.png",
+      "source": "https://serebii.net/itemdex/sprites/spelltag.png"
+    },
+    {
+      "path": "items/held-items/terrainextender.png",
+      "source": "https://serebii.net/itemdex/sprites/terrainextender.png"
+    },
+    {
+      "path": "items/held-items/twistedspoon.png",
+      "source": "https://serebii.net/itemdex/sprites/twistedspoon.png"
+    },
+    {
+      "path": "items/held-items/whiteherb.png",
+      "source": "https://serebii.net/itemdex/sprites/whiteherb.png"
+    },
+    {
+      "path": "items/held-items/widelens.png",
+      "source": "https://serebii.net/itemdex/sprites/widelens.png"
+    },
+    {
+      "path": "items/held-items/wiseglasses.png",
+      "source": "https://serebii.net/itemdex/sprites/wiseglasses.png"
+    },
+    {
+      "path": "items/held-items/zoomlens.png",
+      "source": "https://serebii.net/itemdex/sprites/zoomlens.png"
+    },
+    {
+      "path": "items/mega-stones/abomasite.png",
+      "source": "https://serebii.net/itemdex/sprites/abomasite.png"
+    },
+    {
+      "path": "items/mega-stones/absolite.png",
+      "source": "https://serebii.net/itemdex/sprites/absolite.png"
+    },
+    {
+      "path": "items/mega-stones/absolitez.png",
+      "source": "https://serebii.net/itemdex/sprites/absolitez.png"
+    },
+    {
+      "path": "items/mega-stones/aerodactylite.png",
+      "source": "https://serebii.net/itemdex/sprites/aerodactylite.png"
+    },
+    {
+      "path": "items/mega-stones/aggronite.png",
+      "source": "https://serebii.net/itemdex/sprites/aggronite.png"
+    },
+    {
+      "path": "items/mega-stones/alakazite.png",
+      "source": "https://serebii.net/itemdex/sprites/alakazite.png"
+    },
+    {
+      "path": "items/mega-stones/altarianite.png",
+      "source": "https://serebii.net/itemdex/sprites/altarianite.png"
+    },
+    {
+      "path": "items/mega-stones/ampharosite.png",
+      "source": "https://serebii.net/itemdex/sprites/ampharosite.png"
+    },
+    {
+      "path": "items/mega-stones/audinite.png",
+      "source": "https://serebii.net/itemdex/sprites/audinite.png"
+    },
+    {
+      "path": "items/mega-stones/banettite.png",
+      "source": "https://serebii.net/itemdex/sprites/banettite.png"
+    },
+    {
+      "path": "items/mega-stones/barbaracite.png",
+      "source": "https://serebii.net/itemdex/sprites/barbaracite.png"
+    },
+    {
+      "path": "items/mega-stones/baxcalibrite.png",
+      "source": "https://serebii.net/itemdex/sprites/baxcalibrite.png"
+    },
+    {
+      "path": "items/mega-stones/beedrillite.png",
+      "source": "https://serebii.net/itemdex/sprites/beedrillite.png"
+    },
+    {
+      "path": "items/mega-stones/blastoisinite.png",
+      "source": "https://serebii.net/itemdex/sprites/blastoisinite.png"
+    },
+    {
+      "path": "items/mega-stones/blazikenite.png",
+      "source": "https://serebii.net/itemdex/sprites/blazikenite.png"
+    },
+    {
+      "path": "items/mega-stones/cameruptite.png",
+      "source": "https://serebii.net/itemdex/sprites/cameruptite.png"
+    },
+    {
+      "path": "items/mega-stones/chandelurite.png",
+      "source": "https://serebii.net/itemdex/sprites/chandelurite.png"
+    },
+    {
+      "path": "items/mega-stones/charizarditex.png",
+      "source": "https://serebii.net/itemdex/sprites/charizarditex.png"
+    },
+    {
+      "path": "items/mega-stones/charizarditey.png",
+      "source": "https://serebii.net/itemdex/sprites/charizarditey.png"
+    },
+    {
+      "path": "items/mega-stones/chesnaughtite.png",
+      "source": "https://serebii.net/itemdex/sprites/chesnaughtite.png"
+    },
+    {
+      "path": "items/mega-stones/chimechite.png",
+      "source": "https://serebii.net/itemdex/sprites/chimechite.png"
+    },
+    {
+      "path": "items/mega-stones/clefablite.png",
+      "source": "https://serebii.net/itemdex/sprites/clefablite.png"
+    },
+    {
+      "path": "items/mega-stones/crabominite.png",
+      "source": "https://serebii.net/itemdex/sprites/crabominite.png"
+    },
+    {
+      "path": "items/mega-stones/delphoxite.png",
+      "source": "https://serebii.net/itemdex/sprites/delphoxite.png"
+    },
+    {
+      "path": "items/mega-stones/dragalgite.png",
+      "source": "https://serebii.net/itemdex/sprites/dragalgite.png"
+    },
+    {
+      "path": "items/mega-stones/dragoninite.png",
+      "source": "https://serebii.net/itemdex/sprites/dragoninite.png"
+    },
+    {
+      "path": "items/mega-stones/drampanite.png",
+      "source": "https://serebii.net/itemdex/sprites/drampanite.png"
+    },
+    {
+      "path": "items/mega-stones/eelektrossite.png",
+      "source": "https://serebii.net/itemdex/sprites/eelektrossite.png"
+    },
+    {
+      "path": "items/mega-stones/emboarite.png",
+      "source": "https://serebii.net/itemdex/sprites/emboarite.png"
+    },
+    {
+      "path": "items/mega-stones/excadrite.png",
+      "source": "https://serebii.net/itemdex/sprites/excadrite.png"
+    },
+    {
+      "path": "items/mega-stones/falinksite.png",
+      "source": "https://serebii.net/itemdex/sprites/falinksite.png"
+    },
+    {
+      "path": "items/mega-stones/feraligite.png",
+      "source": "https://serebii.net/itemdex/sprites/feraligite.png"
+    },
+    {
+      "path": "items/mega-stones/floettite.png",
+      "source": "https://serebii.net/itemdex/sprites/floettite.png"
+    },
+    {
+      "path": "items/mega-stones/froslassite.png",
+      "source": "https://serebii.net/itemdex/sprites/froslassite.png"
+    },
+    {
+      "path": "items/mega-stones/galladite.png",
+      "source": "https://serebii.net/itemdex/sprites/galladite.png"
+    },
+    {
+      "path": "items/mega-stones/garchompite.png",
+      "source": "https://serebii.net/itemdex/sprites/garchompite.png"
+    },
+    {
+      "path": "items/mega-stones/garchompitez.png",
+      "source": "https://serebii.net/itemdex/sprites/garchompitez.png"
+    },
+    {
+      "path": "items/mega-stones/gardevoirite.png",
+      "source": "https://serebii.net/itemdex/sprites/gardevoirite.png"
+    },
+    {
+      "path": "items/mega-stones/gengarite.png",
+      "source": "https://serebii.net/itemdex/sprites/gengarite.png"
+    },
+    {
+      "path": "items/mega-stones/glalitite.png",
+      "source": "https://serebii.net/itemdex/sprites/glalitite.png"
+    },
+    {
+      "path": "items/mega-stones/glimmoranite.png",
+      "source": "https://serebii.net/itemdex/sprites/glimmoranite.png"
+    },
+    {
+      "path": "items/mega-stones/golisopite.png",
+      "source": "https://serebii.net/itemdex/sprites/golisopite.png"
+    },
+    {
+      "path": "items/mega-stones/golurkite.png",
+      "source": "https://serebii.net/itemdex/sprites/golurkite.png"
+    },
+    {
+      "path": "items/mega-stones/greninjite.png",
+      "source": "https://serebii.net/itemdex/sprites/greninjite.png"
+    },
+    {
+      "path": "items/mega-stones/gyaradosite.png",
+      "source": "https://serebii.net/itemdex/sprites/gyaradosite.png"
+    },
+    {
+      "path": "items/mega-stones/hawluchanite.png",
+      "source": "https://serebii.net/itemdex/sprites/hawluchanite.png"
+    },
+    {
+      "path": "items/mega-stones/heracronite.png",
+      "source": "https://serebii.net/itemdex/sprites/heracronite.png"
+    },
+    {
+      "path": "items/mega-stones/houndoominite.png",
+      "source": "https://serebii.net/itemdex/sprites/houndoominite.png"
+    },
+    {
+      "path": "items/mega-stones/kangaskhanite.png",
+      "source": "https://serebii.net/itemdex/sprites/kangaskhanite.png"
+    },
+    {
+      "path": "items/mega-stones/latiasite.png",
+      "source": "https://serebii.net/itemdex/sprites/latiasite.png"
+    },
+    {
+      "path": "items/mega-stones/latiosite.png",
+      "source": "https://serebii.net/itemdex/sprites/latiosite.png"
+    },
+    {
+      "path": "items/mega-stones/lopunnite.png",
+      "source": "https://serebii.net/itemdex/sprites/lopunnite.png"
+    },
+    {
+      "path": "items/mega-stones/lucarionite.png",
+      "source": "https://serebii.net/itemdex/sprites/lucarionite.png"
+    },
+    {
+      "path": "items/mega-stones/lucarionitez.png",
+      "source": "https://serebii.net/itemdex/sprites/lucarionitez.png"
+    },
+    {
+      "path": "items/mega-stones/malamarite.png",
+      "source": "https://serebii.net/itemdex/sprites/malamarite.png"
+    },
+    {
+      "path": "items/mega-stones/manectite.png",
+      "source": "https://serebii.net/itemdex/sprites/manectite.png"
+    },
+    {
+      "path": "items/mega-stones/mawilite.png",
+      "source": "https://serebii.net/itemdex/sprites/mawilite.png"
+    },
+    {
+      "path": "items/mega-stones/medichamite.png",
+      "source": "https://serebii.net/itemdex/sprites/medichamite.png"
+    },
+    {
+      "path": "items/mega-stones/meganiumite.png",
+      "source": "https://serebii.net/itemdex/sprites/meganiumite.png"
+    },
+    {
+      "path": "items/mega-stones/meowsticite.png",
+      "source": "https://serebii.net/itemdex/sprites/meowsticite.png"
+    },
+    {
+      "path": "items/mega-stones/metagrossite.png",
+      "source": "https://serebii.net/itemdex/sprites/metagrossite.png"
+    },
+    {
+      "path": "items/mega-stones/pidgeotite.png",
+      "source": "https://serebii.net/itemdex/sprites/pidgeotite.png"
+    },
+    {
+      "path": "items/mega-stones/pinsirite.png",
+      "source": "https://serebii.net/itemdex/sprites/pinsirite.png"
+    },
+    {
+      "path": "items/mega-stones/pyroarite.png",
+      "source": "https://serebii.net/itemdex/sprites/pyroarite.png"
+    },
+    {
+      "path": "items/mega-stones/raichunitex.png",
+      "source": "https://serebii.net/itemdex/sprites/raichunitex.png"
+    },
+    {
+      "path": "items/mega-stones/raichunitey.png",
+      "source": "https://serebii.net/itemdex/sprites/raichunitey.png"
+    },
+    {
+      "path": "items/mega-stones/sablenite.png",
+      "source": "https://serebii.net/itemdex/sprites/sablenite.png"
+    },
+    {
+      "path": "items/mega-stones/salamencite.png",
+      "source": "https://serebii.net/itemdex/sprites/salamencite.png"
+    },
+    {
+      "path": "items/mega-stones/sceptilite.png",
+      "source": "https://serebii.net/itemdex/sprites/sceptilite.png"
+    },
+    {
+      "path": "items/mega-stones/scizorite.png",
+      "source": "https://serebii.net/itemdex/sprites/scizorite.png"
+    },
+    {
+      "path": "items/mega-stones/scolipite.png",
+      "source": "https://serebii.net/itemdex/sprites/scolipite.png"
+    },
+    {
+      "path": "items/mega-stones/scovillainite.png",
+      "source": "https://serebii.net/itemdex/sprites/scovillainite.png"
+    },
+    {
+      "path": "items/mega-stones/scraftinite.png",
+      "source": "https://serebii.net/itemdex/sprites/scraftinite.png"
+    },
+    {
+      "path": "items/mega-stones/sharpedonite.png",
+      "source": "https://serebii.net/itemdex/sprites/sharpedonite.png"
+    },
+    {
+      "path": "items/mega-stones/skarmorite.png",
+      "source": "https://serebii.net/itemdex/sprites/skarmorite.png"
+    },
+    {
+      "path": "items/mega-stones/slowbronite.png",
+      "source": "https://serebii.net/itemdex/sprites/slowbronite.png"
+    },
+    {
+      "path": "items/mega-stones/staraptite.png",
+      "source": "https://serebii.net/itemdex/sprites/staraptite.png"
+    },
+    {
+      "path": "items/mega-stones/starminite.png",
+      "source": "https://serebii.net/itemdex/sprites/starminite.png"
+    },
+    {
+      "path": "items/mega-stones/steelixite.png",
+      "source": "https://serebii.net/itemdex/sprites/steelixite.png"
+    },
+    {
+      "path": "items/mega-stones/swampertite.png",
+      "source": "https://serebii.net/itemdex/sprites/swampertite.png"
+    },
+    {
+      "path": "items/mega-stones/tatsugirinite.png",
+      "source": "https://serebii.net/itemdex/sprites/tatsugirinite.png"
+    },
+    {
+      "path": "items/mega-stones/tyranitarite.png",
+      "source": "https://serebii.net/itemdex/sprites/tyranitarite.png"
+    },
+    {
+      "path": "items/mega-stones/venusaurite.png",
+      "source": "https://serebii.net/itemdex/sprites/venusaurite.png"
+    },
+    {
+      "path": "items/mega-stones/victreebelite.png",
+      "source": "https://serebii.net/itemdex/sprites/victreebelite.png"
+    },
+    {
+      "path": "items/outfits/blousonjacketteammzlogo.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/blousonjacketteammzlogo.png"
+    },
+    {
+      "path": "items/outfits/canari-stylepigtails.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari-stylepigtails.png"
+    },
+    {
+      "path": "items/outfits/canari-stylewinner.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari-stylewinner.png"
+    },
+    {
+      "path": "items/outfits/canariscroptoplemonyellow.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'scroptoplemonyellow.png"
+    },
+    {
+      "path": "items/outfits/canarisfacemasklemonyellow.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'sfacemasklemonyellow.png"
+    },
+    {
+      "path": "items/outfits/canarispose.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'spose.png"
+    },
+    {
+      "path": "items/outfits/canarissatchelregularcolor.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'ssatchelregularcolor.png"
+    },
+    {
+      "path": "items/outfits/canaristracksuitbottomsblackblue.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'stracksuitbottomsblackblue.png"
+    },
+    {
+      "path": "items/outfits/canaristracksuithoodielemonyellow.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canari'stracksuithoodielemonyellow.png"
+    },
+    {
+      "path": "items/outfits/canaristyle.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canaristyle.png"
+    },
+    {
+      "path": "items/outfits/canvassneakersblue.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/canvassneakersblue.png"
+    },
+    {
+      "path": "items/outfits/casualpokemonshirtemboar.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/casualpokemonshirtemboar.png"
+    },
+    {
+      "path": "items/outfits/casualpokemonshirtmeganium.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/casualpokemonshirtmeganium.png"
+    },
+    {
+      "path": "items/outfits/chunkysneakerswhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/chunkysneakerswhite.png"
+    },
+    {
+      "path": "items/outfits/corbeau-styletwo-blockcut.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau-styletwo-blockcut.png"
+    },
+    {
+      "path": "items/outfits/corbeau-stylewinner.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau-stylewinner.png"
+    },
+    {
+      "path": "items/outfits/corbeausglassesmagentadrops.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau'sglassesmagentadrops.png"
+    },
+    {
+      "path": "items/outfits/corbeausleathersatchelblackmagenta.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau'sleathersatchelblackmagenta.png"
+    },
+    {
+      "path": "items/outfits/corbeauspose.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau'spose.png"
+    },
+    {
+      "path": "items/outfits/corbeaussuitjacketandshirtravenblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau'ssuitjacketandshirtravenblack.png"
+    },
+    {
+      "path": "items/outfits/corbeaussuitpantsravenblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeau'ssuitpantsravenblack.png"
+    },
+    {
+      "path": "items/outfits/corbeaustyle.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/corbeaustyle.png"
+    },
+    {
+      "path": "items/outfits/emma-styleshortbob.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma-styleshortbob.png"
+    },
+    {
+      "path": "items/outfits/emmasbodysuitleggingsblackorange.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'sbodysuitleggingsblackorange.png"
+    },
+    {
+      "path": "items/outfits/emmasbodysuitsocksblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'sbodysuitsocksblack.png"
+    },
+    {
+      "path": "items/outfits/emmasbodysuittopblackorange.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'sbodysuittopblackorange.png"
+    },
+    {
+      "path": "items/outfits/emmasglovesblackorange.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'sglovesblackorange.png"
+    },
+    {
+      "path": "items/outfits/emmassneakersblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'ssneakersblack.png"
+    },
+    {
+      "path": "items/outfits/emmastrenchcoatbeige.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/emma'strenchcoatbeige.png"
+    },
+    {
+      "path": "items/outfits/flyawayshortcut.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/flyawayshortcut.png"
+    },
+    {
+      "path": "items/outfits/grisham-styleslickback.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham-styleslickback.png"
+    },
+    {
+      "path": "items/outfits/grishamsapronedpantslightgray.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham'sapronedpantslightgray.png"
+    },
+    {
+      "path": "items/outfits/grishamscheftopgraywhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham'scheftopgraywhite.png"
+    },
+    {
+      "path": "items/outfits/grishamsglasseswhiteframes.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham'sglasseswhiteframes.png"
+    },
+    {
+      "path": "items/outfits/grishamsleathershoesnavyblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham'sleathershoesnavyblack.png"
+    },
+    {
+      "path": "items/outfits/grishamsroundsatchelredblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/grisham'sroundsatchelredblack.png"
+    },
+    {
+      "path": "items/outfits/half-upchignon.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/half-upchignon.png"
+    },
+    {
+      "path": "items/outfits/ivorsclaspedsatchel.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/ivor'sclaspedsatchel.png"
+    },
+    {
+      "path": "items/outfits/jacinthesbejeweledsatchellilac.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/jacinthe'sbejeweledsatchellilac.png"
+    },
+    {
+      "path": "items/outfits/longpokemonshortsemboar.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/longpokemonshortsemboar.png"
+    },
+    {
+      "path": "items/outfits/mid-topsneakersred.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/mid-topsneakersred.png"
+    },
+    {
+      "path": "items/outfits/off-shouldershirtwhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/off-shouldershirtwhite.png"
+    },
+    {
+      "path": "items/outfits/overhandstyle.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/overhandstyle.png"
+    },
+    {
+      "path": "items/outfits/pointedloafersallpurple.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/pointedloafersallpurple.png"
+    },
+    {
+      "path": "items/outfits/rival-jacket-beige.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/rival'sjacketbeige.png"
+    },
+    {
+      "path": "items/outfits/rival-satchel-blue.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/rival'ssatchelblue.png"
+    },
+    {
+      "path": "items/outfits/seriouspose.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/seriouspose.png"
+    },
+    {
+      "path": "items/outfits/simplequartersockswhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/simplequartersockswhite.png"
+    },
+    {
+      "path": "items/outfits/skinnyjeansblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/skinnyjeansblack.png"
+    },
+    {
+      "path": "items/outfits/straightlegpokemonpantsmeganium.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/straightlegpokemonpantsmeganium.png"
+    },
+    {
+      "path": "items/outfits/stripedtrilbyblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/stripedtrilbyblack.png"
+    },
+    {
+      "path": "items/outfits/stripedtrilbywhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/stripedtrilbywhite.png"
+    },
+    {
+      "path": "items/outfits/triumphantlyyellingwinner.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/triumphantlyyellingwinner.png"
+    },
+    {
+      "path": "items/outfits/urbain-shirt-blue.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/urbain'sshirtblue.png"
+    },
+    {
+      "path": "items/outfits/urbain-sneakers-red-blue.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/urbain'ssneakersredblue.png"
+    },
+    {
+      "path": "items/outfits/urbain-style-short-cut.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/urbain-styleshortcut.png"
+    },
+    {
+      "path": "items/outfits/urbain-track-pants-white.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/urbain'strackpantswhite.png"
+    },
+    {
+      "path": "items/outfits/v-neckt-shirtwhite.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/v-neckt-shirtwhite.png"
+    },
+    {
+      "path": "items/outfits/wide-legjeansblack.png",
+      "source": "https://serebii.net/pokemonchampions/custom/icon/wide-legjeansblack.png"
+    },
+    {
+      "path": "items/pokemon/094.png",
+      "source": "https://serebii.net/pokedex-champions/icon/094.png"
+    },
+    {
+      "path": "items/pokemon/115.png",
+      "source": "https://serebii.net/pokedex-champions/icon/115.png"
+    },
+    {
+      "path": "items/pokemon/121.png",
+      "source": "https://serebii.net/pokedex-champions/icon/121.png"
+    },
+    {
+      "path": "items/pokemon/154.png",
+      "source": "https://serebii.net/pokedex-champions/icon/154.png"
+    },
+    {
+      "path": "items/pokemon/160.png",
+      "source": "https://serebii.net/pokedex-champions/icon/160.png"
+    },
+    {
+      "path": "items/pokemon/227.png",
+      "source": "https://serebii.net/pokedex-champions/icon/227.png"
+    },
+    {
+      "path": "items/pokemon/254.png",
+      "source": "https://serebii.net/pokedex-champions/icon/254.png"
+    },
+    {
+      "path": "items/pokemon/257.png",
+      "source": "https://serebii.net/pokedex-champions/icon/257.png"
+    },
+    {
+      "path": "items/pokemon/260.png",
+      "source": "https://serebii.net/pokedex-champions/icon/260.png"
+    },
+    {
+      "path": "items/pokemon/359.png",
+      "source": "https://serebii.net/pokedex-champions/icon/359.png"
+    },
+    {
+      "path": "items/pokemon/373.png",
+      "source": "https://serebii.net/pokedex-champions/icon/373.png"
+    },
+    {
+      "path": "items/pokemon/376.png",
+      "source": "https://serebii.net/pokedex-champions/icon/376.png"
+    },
+    {
+      "path": "items/pokemon/380.png",
+      "source": "https://serebii.net/pokedex-champions/icon/380.png"
+    },
+    {
+      "path": "items/pokemon/381.png",
+      "source": "https://serebii.net/pokedex-champions/icon/381.png"
+    },
+    {
+      "path": "items/pokemon/445.png",
+      "source": "https://serebii.net/pokedex-champions/icon/445.png"
+    },
+    {
+      "path": "items/pokemon/448.png",
+      "source": "https://serebii.net/pokedex-champions/icon/448.png"
+    },
+    {
+      "path": "items/pokemon/500.png",
+      "source": "https://serebii.net/pokedex-champions/icon/500.png"
+    },
+    {
+      "path": "items/pokemon/530.png",
+      "source": "https://serebii.net/pokedex-champions/icon/530.png"
+    },
+    {
+      "path": "items/pokemon/560.png",
+      "source": "https://serebii.net/pokedex-champions/icon/560.png"
+    },
+    {
+      "path": "items/pokemon/604.png",
+      "source": "https://serebii.net/pokedex-champions/icon/604.png"
+    },
+    {
+      "path": "items/pokemon/609.png",
+      "source": "https://serebii.net/pokedex-champions/icon/609.png"
+    },
+    {
+      "path": "items/pokemon/768.png",
+      "source": "https://serebii.net/pokedex-champions/icon/768.png"
+    },
+    {
+      "path": "items/pokemon/812.png",
+      "source": "https://serebii.net/pokedex-champions/icon/812.png"
+    },
+    {
+      "path": "items/pokemon/815.png",
+      "source": "https://serebii.net/pokedex-champions/icon/815.png"
+    },
+    {
+      "path": "items/pokemon/818.png",
+      "source": "https://serebii.net/pokedex-champions/icon/818.png"
+    },
+    {
+      "path": "items/pokemon/978.png",
+      "source": "https://serebii.net/pokedex-champions/icon/978.png"
+    },
+    {
+      "path": "items/pokemon/998.png",
+      "source": "https://serebii.net/pokedex-champions/icon/998.png"
+    },
+    {
+      "path": "items/resources/quick-coupon.png",
+      "source": "https://serebii.net/itemdex/sprites/quickcoupon.png"
+    },
+    {
+      "path": "items/resources/teammate-ticket.png",
+      "source": "https://serebii.net/itemdex/sprites/teammateticket.png"
+    },
+    {
+      "path": "items/resources/training-ticket.png",
+      "source": "https://serebii.net/itemdex/sprites/trainingticket.png"
+    },
+    {
+      "path": "items/resources/vp.png",
+      "source": "https://serebii.net/itemdex/sprites/vp.png"
+    },
+    {
+      "path": "items/tickets/2026worldscommemorativerosterticket.png",
+      "source": "https://serebii.net/itemdex/sprites/2026worldscommemorativerosterticket.png"
+    },
+    {
+      "path": "items/tickets/bug-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/bug-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/dark-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/dark-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/diveballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/diveballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/dragon-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/dragon-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/duskballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/duskballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/electric-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/electric-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/fairy-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/fairy-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/fighting-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/fighting-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/fire-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/fire-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/flying-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/flying-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/ghost-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/ghost-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/grass-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/grass-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/ground-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/ground-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/healballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/healballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/ice-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/ice-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/luxuryballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/luxuryballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/nestballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/nestballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/netballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/netballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/normal-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/normal-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/poison-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/poison-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/pokeballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/pokeballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/premierballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/premierballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/psychic-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/psychic-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/quickballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/quickballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/rarepokeballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/rarepokeballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/repeatballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/repeatballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/rock-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/rock-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/steel-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/steel-typeaffinityticket.png"
+    },
+    {
+      "path": "items/tickets/timerballguaranteedticket.png",
+      "source": "https://serebii.net/itemdex/sprites/timerballguaranteedticket.png"
+    },
+    {
+      "path": "items/tickets/water-typeaffinityticket.png",
+      "source": "https://serebii.net/itemdex/sprites/water-typeaffinityticket.png"
+    },
+    {
+      "path": "items/trainer-icons/absol.png",
+      "source": "https://serebii.net/pokemonchampions/icon/absol.png"
+    },
+    {
+      "path": "items/trainer-icons/baxcalibur.png",
+      "source": "https://serebii.net/pokemonchampions/icon/baxcalibur.png"
+    },
+    {
+      "path": "items/trainer-icons/blaziken.png",
+      "source": "https://serebii.net/pokemonchampions/icon/blaziken.png"
+    },
+    {
+      "path": "items/trainer-icons/chandelure.png",
+      "source": "https://serebii.net/pokemonchampions/icon/chandelure.png"
+    },
+    {
+      "path": "items/trainer-icons/cinderace.png",
+      "source": "https://serebii.net/pokemonchampions/icon/cinderace.png"
+    },
+    {
+      "path": "items/trainer-icons/eelektross.png",
+      "source": "https://serebii.net/pokemonchampions/icon/eelektross.png"
+    },
+    {
+      "path": "items/trainer-icons/emboar.png",
+      "source": "https://serebii.net/pokemonchampions/icon/emboar.png"
+    },
+    {
+      "path": "items/trainer-icons/excadrill.png",
+      "source": "https://serebii.net/pokemonchampions/icon/excadrill.png"
+    },
+    {
+      "path": "items/trainer-icons/feraligatr.png",
+      "source": "https://serebii.net/pokemonchampions/icon/feraligatr.png"
+    },
+    {
+      "path": "items/trainer-icons/garchomp.png",
+      "source": "https://serebii.net/pokemonchampions/icon/garchomp.png"
+    },
+    {
+      "path": "items/trainer-icons/gengar.png",
+      "source": "https://serebii.net/pokemonchampions/icon/gengar.png"
+    },
+    {
+      "path": "items/trainer-icons/golisopod.png",
+      "source": "https://serebii.net/pokemonchampions/icon/golisopod.png"
+    },
+    {
+      "path": "items/trainer-icons/inteleon.png",
+      "source": "https://serebii.net/pokemonchampions/icon/inteleon.png"
+    },
+    {
+      "path": "items/trainer-icons/kangaskhan.png",
+      "source": "https://serebii.net/pokemonchampions/icon/kangaskhan.png"
+    },
+    {
+      "path": "items/trainer-icons/latias.png",
+      "source": "https://serebii.net/pokemonchampions/icon/latias.png"
+    },
+    {
+      "path": "items/trainer-icons/latios.png",
+      "source": "https://serebii.net/pokemonchampions/icon/latios.png"
+    },
+    {
+      "path": "items/trainer-icons/lucario.png",
+      "source": "https://serebii.net/pokemonchampions/icon/lucario.png"
+    },
+    {
+      "path": "items/trainer-icons/megaabsolz.png",
+      "source": "https://serebii.net/pokemonchampions/icon/megaabsolz.png"
+    },
+    {
+      "path": "items/trainer-icons/megagarchompz.png",
+      "source": "https://serebii.net/pokemonchampions/icon/megagarchompz.png"
+    },
+    {
+      "path": "items/trainer-icons/megalucarioz.png",
+      "source": "https://serebii.net/pokemonchampions/icon/megalucarioz.png"
+    },
+    {
+      "path": "items/trainer-icons/meganium.png",
+      "source": "https://serebii.net/pokemonchampions/icon/meganium.png"
+    },
+    {
+      "path": "items/trainer-icons/metagross.png",
+      "source": "https://serebii.net/pokemonchampions/icon/metagross.png"
+    },
+    {
+      "path": "items/trainer-icons/rillaboom.png",
+      "source": "https://serebii.net/pokemonchampions/icon/rillaboom.png"
+    },
+    {
+      "path": "items/trainer-icons/salamence.png",
+      "source": "https://serebii.net/pokemonchampions/icon/salamence.png"
+    },
+    {
+      "path": "items/trainer-icons/sceptile.png",
+      "source": "https://serebii.net/pokemonchampions/icon/sceptile.png"
+    },
+    {
+      "path": "items/trainer-icons/scrafty.png",
+      "source": "https://serebii.net/pokemonchampions/icon/scrafty.png"
+    },
+    {
+      "path": "items/trainer-icons/skarmory.png",
+      "source": "https://serebii.net/pokemonchampions/icon/skarmory.png"
+    },
+    {
+      "path": "items/trainer-icons/starmie.png",
+      "source": "https://serebii.net/pokemonchampions/icon/starmie.png"
+    },
+    {
+      "path": "items/trainer-icons/swampert.png",
+      "source": "https://serebii.net/pokemonchampions/icon/swampert.png"
+    },
+    {
+      "path": "items/trainer-icons/tatsugiri.png",
+      "source": "https://serebii.net/pokemonchampions/icon/tatsugiri.png"
+    }
+  ]
+}
